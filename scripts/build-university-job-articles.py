@@ -29,10 +29,16 @@ EMPLOYERS = {
     'University of Sheffield': ('sheffield', 'Sheffield'),
     'LASE (University of Kent)': ('kent', 'LASE / University of Kent'),
     'University of Surrey': ('surrey', 'Surrey'),
+    'King Abdullah University of Science and Technology (KAUST)': ('kaust', 'KAUST'),
+    'Carnegie Mellon University in Qatar': ('cmu-qatar', 'Carnegie Mellon University in Qatar'),
+    'United Arab Emirates University': ('uaeu', 'United Arab Emirates University'),
 }
 DIRECTORIES = {
     'University of Bath': 'https://www.bath.ac.uk/jobs/vacancies.aspx?cat=-1',
     'University of Leeds': 'https://jobs.leeds.ac.uk/vacancies.aspx?cat=-1',
+    'King Abdullah University of Science and Technology (KAUST)': 'https://www.kaust.edu.sa/en/about/faculty-positions',
+    'Carnegie Mellon University in Qatar': 'https://www.cmu.edu/faculty-office/prospective/faculty-careers/',
+    'United Arab Emirates University': 'https://jobs.uaeu.ac.ae/',
 }
 
 def build(data):
@@ -53,10 +59,11 @@ def build(data):
             note = ' '.join(s.rstrip().rstrip('.') + '.' for s in sentences)
             item = dict(title=job['title'], department=' · '.join(dict.fromkeys(filter(None, [job.get('department'), job['location']]))),
                         salary=job.get('salary', ''), deadline=job['closing_date'], availability=job['status'],
-                        reference=job['reference'], url=job['url'], restrictions='', note=note)
+                        reference=job['reference'], url=job['url'], restrictions='', note=note,
+                        checkedAt=job['checked_at'], deadlineTimezone=job.get('deadline_timezone', 'Europe/London'))
             time = re.fullmatch(r'(\d{1,2}:\d{2})(?:\s*(?:UK time|GMT|BST))?', job.get('closing_time', ''))
             if time:
-                item['deadlineAt'] = datetime.fromisoformat(job['closing_date'] + 'T' + time[1].zfill(5)).replace(tzinfo=ZoneInfo('Europe/London')).isoformat()
+                item['deadlineAt'] = datetime.fromisoformat(job['closing_date'] + 'T' + time[1].zfill(5)).replace(tzinfo=ZoneInfo(job.get('deadline_timezone', 'Europe/London'))).isoformat()
             elif job.get('closing_time'):
                 item['note'] += ' Advertised cut-off: ' + job['closing_time'] + '; check the employer’s instructions.'
             items.append(item)
@@ -66,11 +73,16 @@ def build(data):
         # A collection-wide provider button must not lead to one unrelated vacancy.
         # Each role already carries its individually verified employer advert.
         source = DIRECTORIES.get(employer, '')
+        if employer == 'King Abdullah University of Science and Technology (KAUST)' and group != 'academic':
+            source = 'https://www.kaust.edu.sa/en/about/postdoc-researcher-positions'
+        countries = {j.get('country', 'United Kingdom') for j in jobs}
+        if len(countries) != 1:
+            raise ValueError('A collection must have a consistent location: ' + employer)
         articles.append(dict(
             id=f'university-{slug}-{group}', title=title, category='Jobs',
             excerpt=f'{count} '+('role' if count == 1 else 'roles')+f' at {employer}, with salaries, eligibility notes, closing dates and official application links.',
             body=f'{GROUPS[group]} at {employer}. Browse the selected vacancies below, or search by role, department or reference.\n\nEach entry links directly to the employer’s advert. Red deadline indicators identify roles closing within seven days. Read the full person specification and application instructions before applying.',
-            level='Everyone', region='United Kingdom', deadline='', source=source, references='',
+            level='Everyone', region=countries.pop(), deadline='', source=source, references='',
             status='published', updated=max(j['checked_at'] for j in jobs), kind='Job roundup',
             jobRoundup=dict(employer=employer, checkedAt=checked, sourceUrl=source, items=items),
         ))
