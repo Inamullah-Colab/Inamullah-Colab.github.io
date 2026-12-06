@@ -25,11 +25,11 @@ The **Commonwealth Shared Scholarships** fund full-time study on selected UK Mas
 | Cranfield University | MSc Data Science and Artificial Intelligence for Sustainability |
 | Sheffield Hallam University | MSc Data Science and Artificial Intelligence |
 | University of Surrey | MSc Data Science |
-| Imperial College London | MSc Biomedical Engineering |
+| [Imperial College London](https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/commonwealth-shared-scholarship-20272028.php) | MSc Biomedical Engineering; MSc Human and Biological Robotics; MSc Nanomedicine and Nanodiagnostics |
 | London School of Hygiene & Tropical Medicine | MSc Public Health for Eye Care |
-| University of Oxford | MSc Global Health Science and Epidemiology |
+| [University of Southampton](https://www.southampton.ac.uk/study/fees-funding/scholarships/partnerships-commonwealth-shared) | MSc Cancer Biology and Immunology; MSc Electrochemistry and Battery Technologies; MSc Fashion Management; MSc Gerontology |
 
-This is a shortlist, not the full scheme. The [official course list](https://cscuk.fcdo.gov.uk/commonwealth-shared-scholarships-eligible-courses/) also includes conservation, education, engineering, policy, public health and many other subjects. A participating university’s other courses are not automatically eligible.
+This is a shortlist, not the full scheme. The [official course list](https://cscuk.fcdo.gov.uk/commonwealth-shared-scholarships-eligible-courses/) also includes conservation, education, engineering, policy, public health and many other subjects. A participating university’s other courses are not automatically eligible. An approved course can already be closed to new applicants: [Oxford's MSc Global Health Science and Epidemiology](https://www.ndph.ox.ac.uk/study-with-us/MSc-GHSE) had a separate university deadline of noon on 1 December.
 
 ## What the award covers
 
@@ -42,7 +42,7 @@ Applicants must hold citizenship or recognised refugee status in an eligible Com
 ## How to apply
 
 1. Pick an approved course and look up its entry requirements and scholarship instructions on the university’s website.
-2. Apply for the course separately. **Stirling** asks you to apply first and enter your student number in CSC Central; you do not need to wait for an offer. **Bristol** requires a course application and valid Bristol student ID for consideration. **St Andrews** recommends applying to the course first and says applicants should do so before its selection starts in mid-January; contact its scholarships team about the course application fee waiver.
+2. Apply for the course separately. **Stirling** asks you to apply first and enter your student number in CSC Central; you do not need to wait for an offer. **Bristol** requires a course application and valid Bristol student ID for consideration. **St Andrews** recommends applying to the course first and says applicants should do so before its selection starts in mid-January; contact its scholarships team about the course application fee waiver. **Southampton** starts with CSC Central and invites shortlisted applicants to apply to the university in mid-February. **Imperial** lists 6 January 2027 at 11:59 pm GMT as its separate course application deadline; the CSC deadline is still 8 December. Consult the [university contact directory](https://cscuk.fcdo.gov.uk/commonwealth-shared-scholarships-university-contact-details/) if your institution’s instructions are unclear.
 3. Submit the scholarship application via [CSC Central from the official application page](https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships-applications/). Upload proof of citizenship or refugee status, complete higher-education transcripts (and certified translations if required), and at least two signed references as PDFs by the scholarship deadline. The CSC will not accept references after the deadline.
 4. Explain what you want to do after the degree and how the course would help you address a specific need in your home country. You may apply for multiple approved courses or universities but can accept only one Shared Scholarship.
 
