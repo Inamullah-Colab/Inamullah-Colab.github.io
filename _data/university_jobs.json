@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-15",
   "discovery_source": "https://www.jobs.ac.uk/",
   "scope": "Employer-specific subject and role collections, using the same searchable roundup format as Cambridge, Oxford and Southampton. Selected verified adverts; not exhaustive.",
   "jobs": [
@@ -23,8 +23,8 @@
       "editor_note": "The current employer advert and application portal show 11 November; some search listings still show 16 November. Follow the employer’s deadline. Official advert could not be retrieved on 1 December 2026 (HTTP Error 404: Not Found). Previous details and verification date retained.",
       "department": "Digital and Technology",
       "collection_group": "computing",
-      "last_review_attempt": "2026-12-08",
-      "verification_note": "Official advert could not be retrieved on 8 December 2026 (HTTP 404). Previous details and verification date retained.",
+      "last_review_attempt": "2026-12-15",
+      "verification_note": "Official advert returned HTTP 404 on 15 December 2026. Previous details and successful verification date retained.",
       "status_history": [
         {
           "date": "2026-11-17",
@@ -269,18 +269,26 @@
       "discovery_url": "https://www.jobs.ac.uk/job/DTN873/clinical-research-fellow-in-acute-takotsubo-cardiomyopathy",
       "closing_date": "2026-12-10",
       "closing_time": "",
-      "checked_at": "2026-12-08",
-      "status": "open",
+      "checked_at": "2026-12-15",
+      "status": "closed",
       "department": "Institute of Medical Sciences, School of Medicine, Medical Sciences and Nutrition",
       "collection_group": "health",
-      "last_review_attempt": "2026-12-08",
-      "verification_note": "Individual official employer advert rechecked on 8 December 2026; published deadline and application availability confirmed.",
+      "last_review_attempt": "2026-12-15",
+      "verification_note": "Official employer page confirms closure or advert unavailability after the recorded deadline.",
       "deadline_history": [
         {
           "date": "2026-12-01",
           "previous": "2026-11-26",
           "current": "2026-12-10",
           "source": "https://www.abdnjobs.co.uk/vacancy/clinical-research-fellow-622367.html"
+        }
+      ],
+      "status_history": [
+        {
+          "date": "2026-12-15",
+          "previous_status": "open",
+          "status": "closed",
+          "previous_checked_at": "2026-12-08"
         }
       ]
     },
@@ -484,8 +492,8 @@
       "status": "unverified",
       "department": "London College of Fashion, Academic Strategy",
       "collection_group": "academic",
-      "last_review_attempt": "2026-12-08",
-      "verification_note": "Official advert could not be retrieved on 8 December 2026 (HTTP 404). Previous details and verification date retained.",
+      "last_review_attempt": "2026-12-15",
+      "verification_note": "Official advert returned HTTP 404 on 15 December 2026. Previous details and successful verification date retained.",
       "editor_note": "Official advert could not be retrieved on 1 December 2026 (HTTP Error 404: Not Found). Previous details and verification date retained.",
       "status_history": [
         {
@@ -634,13 +642,13 @@
       "discovery_url": "https://www.jobs.ac.uk/job/DTP387/lecturer-or-senior-lecturer-in-ai-augmented-software-engineering",
       "closing_date": "2027-01-08",
       "closing_time": "",
-      "checked_at": "2026-12-08",
+      "checked_at": "2026-12-15",
       "status": "open",
       "editor_note": "The employer advert gives 8 January 2027. A different date appears in the jobs.ac.uk header; the employer’s date is used here.",
       "department": "Department of Computer Science",
       "collection_group": "academic",
-      "last_review_attempt": "2026-12-08",
-      "verification_note": "Individual official employer advert rechecked on 8 December 2026; published deadline and application availability confirmed."
+      "last_review_attempt": "2026-12-15",
+      "verification_note": "Official employer advert and published deadline rechecked on 15 December 2026; applications remain available."
     },
     {
       "id": "bath-CC14064",
@@ -656,14 +664,22 @@
       "url": "https://www.bath.ac.uk/jobs/Vacancy.aspx?ref=CC14064",
       "discovery_url": "https://www.bath.ac.uk/jobs/vacancies.aspx?cat=-1",
       "closing_date": "2026-12-14",
-      "checked_at": "2026-12-08",
-      "status": "open",
+      "checked_at": "2026-12-15",
+      "status": "closed",
       "department": "Chemical Engineering",
       "editor_note": "",
       "subject": "Engineering and industrial innovation",
       "collection_group": "computing",
-      "last_review_attempt": "2026-12-08",
-      "verification_note": "Individual official employer advert rechecked on 8 December 2026; published deadline and application availability confirmed."
+      "last_review_attempt": "2026-12-15",
+      "verification_note": "Official employer page confirms closure or advert unavailability after the recorded deadline.",
+      "status_history": [
+        {
+          "date": "2026-12-15",
+          "previous_status": "open",
+          "status": "closed",
+          "previous_checked_at": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "bath-SS14070",
@@ -818,14 +834,14 @@
       "url": "https://www.bath.ac.uk/jobs/Vacancy.aspx?ref=SS14044",
       "discovery_url": "https://www.bath.ac.uk/jobs/vacancies.aspx?cat=-1",
       "closing_date": "2026-12-16",
-      "checked_at": "2026-12-08",
+      "checked_at": "2026-12-15",
       "status": "open",
       "department": "Mathematical Sciences",
       "editor_note": "",
       "subject": "Mathematics and data science",
       "collection_group": "academic",
-      "last_review_attempt": "2026-12-08",
-      "verification_note": "Individual official employer advert rechecked on 8 December 2026; published deadline and application availability confirmed."
+      "last_review_attempt": "2026-12-15",
+      "verification_note": "Official employer advert and published deadline rechecked on 15 December 2026; applications remain available."
     },
     {
       "id": "bath-SS13987",
@@ -1426,13 +1442,13 @@
       "url": "https://jobs.leeds.ac.uk/vacancy.aspx?ref=FBSBY1218",
       "discovery_url": "https://www.jobs.ac.uk/job/DTM152/lecturer-in-plant-science",
       "closing_date": "2027-01-03",
-      "checked_at": "2026-12-08",
+      "checked_at": "2026-12-15",
       "status": "open",
       "closing_time": "",
       "subject": "Biology and plant science",
       "collection_group": "academic",
-      "last_review_attempt": "2026-12-08",
-      "verification_note": "Individual official employer advert rechecked on 8 December 2026; published deadline and application availability confirmed."
+      "last_review_attempt": "2026-12-15",
+      "verification_note": "Official employer advert and published deadline rechecked on 15 December 2026; applications remain available."
     },
     {
       "id": "leeds-FBSBY1219",
@@ -1448,13 +1464,13 @@
       "url": "https://jobs.leeds.ac.uk/vacancy.aspx?ref=FBSBY1219",
       "discovery_url": "https://www.jobs.ac.uk/job/DTM143/lecturer-in-zoology-or-animal-science",
       "closing_date": "2027-01-03",
-      "checked_at": "2026-12-08",
+      "checked_at": "2026-12-15",
       "status": "open",
       "closing_time": "",
       "subject": "Biology and animal science",
       "collection_group": "academic",
-      "last_review_attempt": "2026-12-08",
-      "verification_note": "Individual official employer advert rechecked on 8 December 2026; published deadline and application availability confirmed."
+      "last_review_attempt": "2026-12-15",
+      "verification_note": "Official employer advert and published deadline rechecked on 15 December 2026; applications remain available."
     },
     {
       "id": "leeds-AHCPR1088",
@@ -1592,13 +1608,13 @@
       "url": "https://jobs.leeds.ac.uk/vacancy.aspx?ref=EPSPA1140",
       "discovery_url": null,
       "closing_date": "2027-01-04",
-      "checked_at": "2026-12-08",
+      "checked_at": "2026-12-15",
       "status": "open",
       "closing_time": "",
       "subject": "Physics and quantum theory",
       "collection_group": "engineering",
-      "last_review_attempt": "2026-12-08",
-      "verification_note": "Individual official employer advert rechecked on 8 December 2026; published deadline and application availability confirmed."
+      "last_review_attempt": "2026-12-15",
+      "verification_note": "Official employer advert and published deadline rechecked on 15 December 2026; applications remain available."
     },
     {
       "id": "leeds-MHHEA1283",
@@ -2441,15 +2457,15 @@
       "url": "https://www.jobs.manchester.ac.uk/Job/JobDetail?JobId=45701",
       "discovery_url": "https://www.jobs.manchester.ac.uk/Job/JobDetail?JobId=45701",
       "closing_date": "2026-12-21",
-      "checked_at": "2026-12-08",
+      "checked_at": "2026-12-15",
       "status": "open",
       "closing_time": "Midnight on the closing date",
       "department": "Dalton Nuclear Institute",
       "editor_note": "Employer describes three fellowships under this reference and four posts across SAE-032060 and SAE-032063; applicants are asked to submit only one application under their preferred reference.",
       "subject": "Engineering & physical sciences",
       "collection_group": "engineering",
-      "last_review_attempt": "2026-12-08",
-      "verification_note": "Individual official employer advert rechecked on 8 December 2026; published deadline and application availability confirmed."
+      "last_review_attempt": "2026-12-15",
+      "verification_note": "Official employer advert and published deadline rechecked on 15 December 2026; applications remain available."
     },
     {
       "id": "manchester-psx-032657",
@@ -2901,10 +2917,18 @@
       "url": "https://jobs.leeds.ac.uk/vacancy.aspx?ref=AHCPR1090",
       "discovery_url": "https://www.jobs.ac.uk/job/DTS635/research-assistant-in-philosophy-religion-and-history-of-science",
       "closing_date": "2026-12-13",
-      "status": "open",
-      "checked_at": "2026-12-08",
-      "last_review_attempt": "2026-12-08",
-      "verification_note": "Individual official employer advert rechecked on 8 December 2026; published deadline and application availability confirmed."
+      "status": "closed",
+      "checked_at": "2026-12-15",
+      "last_review_attempt": "2026-12-15",
+      "verification_note": "Official employer page confirms closure or advert unavailability after the recorded deadline.",
+      "status_history": [
+        {
+          "date": "2026-12-15",
+          "previous_status": "open",
+          "status": "closed",
+          "previous_checked_at": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "sheffield-3427",
@@ -2923,10 +2947,18 @@
       "url": "https://jobsite.sheffield.ac.uk/job/Prospect-Researcher/3427-en_GB",
       "discovery_url": "https://www.jobs.ac.uk/job/DTS080/prospect-researcher",
       "closing_date": "2026-12-14",
-      "status": "open",
-      "checked_at": "2026-12-08",
-      "last_review_attempt": "2026-12-08",
-      "verification_note": "Individual official employer advert rechecked on 8 December 2026; published deadline and application availability confirmed."
+      "status": "closed",
+      "checked_at": "2026-12-15",
+      "last_review_attempt": "2026-12-15",
+      "verification_note": "Official employer page confirms closure or advert unavailability after the recorded deadline.",
+      "status_history": [
+        {
+          "date": "2026-12-15",
+          "previous_status": "open",
+          "status": "closed",
+          "previous_checked_at": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "sheffield-3331",
@@ -2976,9 +3008,9 @@
       "employer": "University of Sheffield",
       "group": "research",
       "status": "open",
-      "checked_at": "2026-12-08",
-      "last_review_attempt": "2026-12-08",
-      "verification_note": "Individual official employer advert rechecked on 8 December 2026; published deadline and application availability confirmed."
+      "checked_at": "2026-12-15",
+      "last_review_attempt": "2026-12-15",
+      "verification_note": "Official employer advert and published deadline rechecked on 15 December 2026; applications remain available."
     },
     {
       "id": "kaust-interfolio-192592",
@@ -2999,10 +3031,10 @@
       "closing_date": "2027-01-31",
       "closing_time": "",
       "deadline_timezone": "Asia/Riyadh",
-      "checked_at": "2026-12-08",
+      "checked_at": "2026-12-15",
       "status": "open",
-      "last_review_attempt": "2026-12-08",
-      "verification_note": "Individual official employer advert rechecked on 8 December 2026; published deadline and application availability confirmed.",
+      "last_review_attempt": "2026-12-15",
+      "verification_note": "Official employer advert and published deadline rechecked on 15 December 2026; applications remain available.",
       "editor_note": "The employer portal lists 31 January 2027. The earlier full-consideration date was 31 October 2026; the advert says the search continues until filled. Apply promptly. Reference shown is the Interfolio advert ID."
     },
     {
@@ -3024,10 +3056,10 @@
       "closing_date": "2027-01-31",
       "closing_time": "",
       "deadline_timezone": "Asia/Riyadh",
-      "checked_at": "2026-12-08",
+      "checked_at": "2026-12-15",
       "status": "open",
-      "last_review_attempt": "2026-12-08",
-      "verification_note": "Individual official employer advert rechecked on 8 December 2026; published deadline and application availability confirmed.",
+      "last_review_attempt": "2026-12-15",
+      "verification_note": "Official employer advert and published deadline rechecked on 15 December 2026; applications remain available.",
       "editor_note": "The employer portal lists 31 January 2027. The earlier full-consideration date was 31 October 2026; the advert says the search continues until filled. Apply promptly. Reference shown is the Interfolio advert ID."
     },
     {
@@ -3049,10 +3081,10 @@
       "closing_date": "2027-01-31",
       "closing_time": "",
       "deadline_timezone": "Asia/Riyadh",
-      "checked_at": "2026-12-08",
+      "checked_at": "2026-12-15",
       "status": "open",
-      "last_review_attempt": "2026-12-08",
-      "verification_note": "Individual official employer advert rechecked on 8 December 2026; published deadline and application availability confirmed.",
+      "last_review_attempt": "2026-12-15",
+      "verification_note": "Official employer advert and published deadline rechecked on 15 December 2026; applications remain available.",
       "editor_note": "The employer portal lists 31 January 2027. The earlier full-consideration date was 31 October 2026; the advert says the search continues until filled. Apply promptly. Reference shown is the Interfolio advert ID."
     },
     {
@@ -3074,10 +3106,10 @@
       "closing_date": "2026-12-15",
       "closing_time": "",
       "deadline_timezone": "Asia/Riyadh",
-      "checked_at": "2026-12-08",
+      "checked_at": "2026-12-15",
       "status": "open",
-      "last_review_attempt": "2026-12-08",
-      "verification_note": "Individual official employer advert rechecked on 8 December 2026; published deadline and application availability confirmed.",
+      "last_review_attempt": "2026-12-15",
+      "verification_note": "Official employer advert and published deadline rechecked on 15 December 2026; applications remain available.",
       "editor_note": "Reference shown is the Interfolio advert ID. Follow the advert’s instructions for the required application documents."
     },
     {
@@ -3099,10 +3131,10 @@
       "closing_date": "2026-12-31",
       "closing_time": "",
       "deadline_timezone": "Asia/Riyadh",
-      "checked_at": "2026-12-08",
+      "checked_at": "2026-12-15",
       "status": "open",
-      "last_review_attempt": "2026-12-08",
-      "verification_note": "Individual official employer advert rechecked on 8 December 2026; published deadline and application availability confirmed.",
+      "last_review_attempt": "2026-12-15",
+      "verification_note": "Official employer advert and published deadline rechecked on 15 December 2026; applications remain available.",
       "editor_note": "The portal lists 31 December 2026; review is ongoing until filled. The advert requests one PDF by email to the named principal investigator; follow the linked employer instructions. Reference is the Interfolio advert ID."
     },
     {
@@ -3124,10 +3156,10 @@
       "closing_date": "2027-01-15",
       "closing_time": "",
       "deadline_timezone": "Asia/Qatar",
-      "checked_at": "2026-12-08",
+      "checked_at": "2026-12-15",
       "status": "open",
-      "last_review_attempt": "2026-12-08",
-      "verification_note": "Individual official employer advert rechecked on 8 December 2026; published deadline and application availability confirmed.",
+      "last_review_attempt": "2026-12-15",
+      "verification_note": "Official employer advert and published deadline rechecked on 15 December 2026; applications remain available.",
       "editor_note": "Employer instructions give 15 January 2027 or until filled. Submit through Interfolio; a two-minute introductory video and teaching/research statements are among the required materials. Reference is the Interfolio advert ID."
     },
     {
@@ -3149,10 +3181,10 @@
       "closing_date": "2027-01-15",
       "closing_time": "",
       "deadline_timezone": "Asia/Qatar",
-      "checked_at": "2026-12-08",
+      "checked_at": "2026-12-15",
       "status": "open",
-      "last_review_attempt": "2026-12-08",
-      "verification_note": "Individual official employer advert rechecked on 8 December 2026; published deadline and application availability confirmed.",
+      "last_review_attempt": "2026-12-15",
+      "verification_note": "Official employer advert and published deadline rechecked on 15 December 2026; applications remain available.",
       "editor_note": "Employer instructions give 15 January 2027 or until filled. This is distinct from the multi-year teaching-faculty search. Reference is the Interfolio advert ID."
     },
     {
@@ -3174,10 +3206,10 @@
       "closing_date": "2027-01-17",
       "closing_time": "",
       "deadline_timezone": "Asia/Qatar",
-      "checked_at": "2026-12-08",
+      "checked_at": "2026-12-15",
       "status": "open",
-      "last_review_attempt": "2026-12-08",
-      "verification_note": "Individual official employer advert rechecked on 8 December 2026; published deadline and application availability confirmed.",
+      "last_review_attempt": "2026-12-15",
+      "verification_note": "Official employer advert and published deadline rechecked on 15 December 2026; applications remain available.",
       "editor_note": "The employer gives 17 January 2027 and says review continues until filled. Application requires a CV, cover letter, three referees and a short video. Reference is the Interfolio advert ID."
     },
     {
@@ -3199,10 +3231,10 @@
       "closing_date": "2026-12-31",
       "closing_time": "",
       "deadline_timezone": "Asia/Dubai",
-      "checked_at": "2026-12-08",
+      "checked_at": "2026-12-15",
       "status": "open",
-      "last_review_attempt": "2026-12-08",
-      "verification_note": "Individual official employer advert rechecked on 8 December 2026; published deadline and application availability confirmed.",
+      "last_review_attempt": "2026-12-15",
+      "verification_note": "Official employer advert and published deadline rechecked on 15 December 2026; applications remain available.",
       "editor_note": "Official advert displayed an active Apply link on 2 December 2026. Reference shown is the employer portal’s posting ID; descriptive subject wording distinguishes otherwise generic job titles."
     },
     {
@@ -3224,10 +3256,10 @@
       "closing_date": "2026-12-31",
       "closing_time": "",
       "deadline_timezone": "Asia/Dubai",
-      "checked_at": "2026-12-08",
+      "checked_at": "2026-12-15",
       "status": "open",
-      "last_review_attempt": "2026-12-08",
-      "verification_note": "Individual official employer advert rechecked on 8 December 2026; published deadline and application availability confirmed.",
+      "last_review_attempt": "2026-12-15",
+      "verification_note": "Official employer advert and published deadline rechecked on 15 December 2026; applications remain available.",
       "editor_note": "Official advert displayed an active Apply link on 2 December 2026. Reference shown is the employer portal’s posting ID; descriptive subject wording distinguishes otherwise generic job titles."
     },
     {
@@ -3282,10 +3314,10 @@
       "closing_date": "2026-12-31",
       "closing_time": "",
       "deadline_timezone": "Asia/Dubai",
-      "checked_at": "2026-12-08",
+      "checked_at": "2026-12-15",
       "status": "open",
-      "last_review_attempt": "2026-12-08",
-      "verification_note": "Individual official employer advert rechecked on 8 December 2026; published deadline and application availability confirmed.",
+      "last_review_attempt": "2026-12-15",
+      "verification_note": "Official employer advert and published deadline rechecked on 15 December 2026; applications remain available.",
       "editor_note": "Official advert displayed an active Apply link on 2 December 2026. Reference shown is the employer portal’s posting ID; descriptive subject wording distinguishes otherwise generic job titles."
     },
     {
@@ -3304,11 +3336,13 @@
       "url": "https://www.bath.ac.uk/jobs/Vacancy.aspx?ref=ED13940R",
       "discovery_url": "https://www.jobs.ac.uk/job/DTV639/lecturer",
       "closing_date": "2027-01-03",
-      "checked_at": "2026-12-08",
+      "checked_at": "2026-12-15",
       "status": "open",
       "closing_time": "",
       "country": "United Kingdom",
-      "deadline_timezone": "Europe/London"
+      "deadline_timezone": "Europe/London",
+      "last_review_attempt": "2026-12-15",
+      "verification_note": "Official employer advert and published deadline rechecked on 15 December 2026; applications remain available."
     },
     {
       "id": "leeds-ENVGE1288",
@@ -3326,11 +3360,13 @@
       "url": "https://jobs.leeds.ac.uk/Vacancy.aspx?ref=ENVGE1288",
       "discovery_url": "https://www.jobs.ac.uk/job/DTT803/research-fellow-in-geo-foundation-models",
       "closing_date": "2026-12-20",
-      "checked_at": "2026-12-08",
+      "checked_at": "2026-12-15",
       "status": "open",
       "closing_time": "",
       "country": "United Kingdom",
-      "deadline_timezone": "Europe/London"
+      "deadline_timezone": "Europe/London",
+      "last_review_attempt": "2026-12-15",
+      "verification_note": "Official employer advert and published deadline rechecked on 15 December 2026; applications remain available."
     },
     {
       "id": "leeds-CSRIS1409",
@@ -3348,11 +3384,13 @@
       "url": "https://jobs.leeds.ac.uk/Vacancy.aspx?ref=CSRIS1409",
       "discovery_url": "https://www.jobs.ac.uk/job/DTU531/sar-scientist-landslide-and-geohazard-monitoring",
       "closing_date": "2026-12-15",
-      "checked_at": "2026-12-08",
+      "checked_at": "2026-12-15",
       "status": "open",
       "closing_time": "",
       "country": "United Kingdom",
-      "deadline_timezone": "Europe/London"
+      "deadline_timezone": "Europe/London",
+      "last_review_attempt": "2026-12-15",
+      "verification_note": "Official employer advert and published deadline rechecked on 15 December 2026; applications remain available."
     },
     {
       "id": "newcastle-29982",
@@ -3370,7 +3408,76 @@
       "url": "https://jobs.ncl.ac.uk/job/Newcastle-Lecturer-in-Information-Systems-ManagementDigital-Business-%28Teaching-%26-Scholarship%29/1462087033/",
       "discovery_url": "https://www.jobs.ac.uk/job/DTU538/lecturer-in-information-systems-management-digital-business-teaching-and-scholarship",
       "closing_date": "2027-01-03",
-      "checked_at": "2026-12-08",
+      "checked_at": "2026-12-15",
+      "status": "open",
+      "closing_time": "",
+      "country": "United Kingdom",
+      "deadline_timezone": "Europe/London",
+      "last_review_attempt": "2026-12-15",
+      "verification_note": "Official employer advert and published deadline rechecked on 15 December 2026; applications remain available."
+    },
+    {
+      "id": "leeds-ENVEE1890",
+      "title": "Research Fellow in Atomic-Scale Simulation in Planetary Cores",
+      "employer": "University of Leeds",
+      "location": "Leeds – Main Campus, United Kingdom",
+      "reference": "ENVEE1890",
+      "group": "research",
+      "collection_group": "engineering",
+      "department": "School of Earth, Environment and Sustainability",
+      "closing_date": "2027-01-03",
+      "role_type": "Full time, 37.5 hours per week; fixed term for three years",
+      "salary": "£41,885–£49,798 per annum (Grade 7)",
+      "summary": "Model chemical exchange between Earth’s core and mantle using atomic-scale simulations. Integrate the results into models of the core’s thermal and magnetic history, working with Leeds and UCL researchers.",
+      "eligibility": "PhD completed or near completion in geophysics, physics or a highly numerical discipline; computational modelling and atomic-scale simulation expertise, independent research skills and a developing publication record.",
+      "url": "https://jobs.leeds.ac.uk/Vacancy.aspx?ref=ENVEE1890",
+      "discovery_url": "https://www.jobs.ac.uk/job/DTV161/research-fellow-in-atomic-scale-simulation-in-planetary-cores",
+      "checked_at": "2026-12-15",
+      "status": "open",
+      "closing_time": "",
+      "country": "United Kingdom",
+      "deadline_timezone": "Europe/London"
+    },
+    {
+      "id": "leeds-FBSMB1327",
+      "title": "Research Fellow in the Folding and Assembly of Membrane Proteins (using DMS)",
+      "employer": "University of Leeds",
+      "location": "Leeds – Main Campus, United Kingdom",
+      "reference": "FBSMB1327",
+      "group": "research",
+      "collection_group": "health",
+      "department": "School of Molecular & Cellular Biology",
+      "closing_date": "2027-01-21",
+      "role_type": "Full time; fixed term for 36 months",
+      "salary": "£41,885–£49,798 per annum (Grade 7)",
+      "summary": "Investigate bacterial outer-membrane protein folding with deep mutational scanning. Build and interpret experimental datasets, use machine-learning analysis and test predictions in laboratory assays to inform protein engineering.",
+      "eligibility": "PhD completed or near completion in structural biology, biochemistry or a related subject, with molecular biology, biochemical or microbiological research experience.",
+      "url": "https://jobs.leeds.ac.uk/Vacancy.aspx?ref=FBSMB1327",
+      "discovery_url": "https://www.jobs.ac.uk/job/DTW353/research-fellow-in-the-folding-and-assembly-of-membrane-proteins-using-dms",
+      "checked_at": "2026-12-15",
+      "status": "open",
+      "closing_time": "",
+      "country": "United Kingdom",
+      "deadline_timezone": "Europe/London",
+      "editor_note": "The official employer advert gives 21 January 2027; the discovery listing gives 14 January. Follow the employer deadline."
+    },
+    {
+      "id": "leeds-EPSMA1145",
+      "title": "Research Fellow in Paleoclimate and Pollen Chemistry",
+      "employer": "University of Leeds",
+      "location": "Leeds – Main Campus, United Kingdom",
+      "reference": "EPSMA1145",
+      "group": "research",
+      "collection_group": "engineering",
+      "department": "School of Mathematics; School of Earth, Environment and Sustainability",
+      "closing_date": "2027-01-20",
+      "role_type": "Full time; fixed term for three years",
+      "salary": "£41,885–£49,798 per annum (Grade 7)",
+      "summary": "Use the Lake Suigetsu sediment record to investigate historical changes in surface UV-B radiation and their relationship to volcanic, solar and geomagnetic events. Collaborate internationally on environmental reconstruction.",
+      "eligibility": "Expertise in either Quaternary pollen reconstruction and palaeoecology or volcanic emissions and igneous petrology. Interdisciplinary collaboration and travel to project partners are expected; consult the candidate brief for full requirements.",
+      "url": "https://jobs.leeds.ac.uk/Vacancy.aspx?ref=EPSMA1145",
+      "discovery_url": "https://www.jobs.ac.uk/job/DTX858/research-fellow-in-paleoclimate-and-pollen-chemistry",
+      "checked_at": "2026-12-15",
       "status": "open",
       "closing_time": "",
       "country": "United Kingdom",
