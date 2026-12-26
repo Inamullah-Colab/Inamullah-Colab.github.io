@@ -1,0 +1,32 @@
+{% assign collection = site.data.curated_phds[include.key] %}
+{% assign projects = collection.projects | sort: 'deadline' %}
+<link rel="stylesheet" href="/assets/css/university-jobs.css?v=20261110">
+<link rel="stylesheet" href="/assets/css/birmingham-phds.css?v=20261115">
+<div class="university-jobs birmingham-phds">
+  <p class="job-checked"><strong>Checked {{ collection.checked_at | date: '%-d %B %Y' }}</strong> · {{ projects.size }} {% if projects.size == 1 %}listing{% else %}listings{% endif %} · {{ collection.region | escape }}</p>
+  <p>{{ collection.description | escape }}</p>
+  <p><a href="/knowledge/?section=Scholarships">All scholarships</a></p>
+  {% if collection.family == 'napier' %}
+  <nav class="phd-group-nav" aria-label="Edinburgh Napier PhD subjects">
+    {% for entry in site.data.curated_phds %}{% assign related = entry[1] %}{% if related.family == 'napier' %}<a href="{{ related.permalink | escape }}"{% if entry[0] == include.key %} aria-current="page"{% endif %}>{{ related.title | remove: 'Edinburgh Napier PhDs: ' | escape }} <span>({{ related.projects.size }})</span></a>{% endif %}{% endfor %}
+  </nav>
+  {% endif %}
+  <p class="job-key">Red lines flag deadlines within seven days. Closing times are UK local time and shown only if published. Deadlines that have elapsed are labelled as passed. Funding is competitive.</p>
+  {% for project in projects %}
+  <section class="university-job" id="{{ project.id | escape }}" data-phd-deadline="{{ project.deadline | escape }}" data-phd-instant="{{ project.deadline_iso | escape }}" data-phd-kind="{{ project.deadline_kind | escape }}" data-phd-status="{{ project.status | escape }}" data-phd-checked="{{ project.checked_at | escape }}">
+    <div class="job-heading"><h2>{{ project.title | escape }}</h2><span class="job-status" data-phd-status-label>Listed at last check</span></div>
+    <p class="job-employer">{{ project.programme | escape }} · {{ project.reference | escape }}</p>
+    <p>{{ project.summary | escape }}</p>
+    <dl class="job-facts"><div><dt>Application deadline</dt><dd><time datetime="{{ project.deadline | escape }}">{{ project.deadline | date: '%-d %B %Y' }}</time>{% if project.deadline_time %} · {{ project.deadline_time | escape }}{% else %}<small>Closing time not stated</small>{% endif %}</dd></div><div><dt>Funding</dt><dd>{{ project.funding | escape }}</dd></div></dl>
+    <p><strong>Eligibility:</strong> {{ project.eligibility | escape }}</p>
+    <p><strong>Background:</strong> {{ project.requirements | escape }}</p>
+    {% if project.supervisors %}<p><strong>Supervision:</strong> {{ project.supervisors | escape }}</p>{% endif %}
+    <p><strong>How to apply:</strong> {{ project.application | escape }}</p>
+    {% if project.note %}<p class="phd-note"><strong>Check before applying:</strong> {{ project.note | escape }}</p>{% endif %}
+    <p class="job-links"><a href="{{ project.url | escape }}" target="_blank" rel="noopener noreferrer">Read the university or programme advert ↗</a>{% if project.application_url and project.application_url != project.url %}<a href="{{ project.application_url | escape }}" target="_blank" rel="noopener noreferrer">Application or funding instructions ↗</a>{% endif %}{% if project.extra_source %}<a href="{{ project.extra_source | escape }}" target="_blank" rel="noopener noreferrer">Additional official source ↗</a>{% endif %}</p>
+  </section>
+  {% endfor %}
+  <p class="job-source-note">{{ collection.scope | escape }} Award amounts for 2026/27 are not guaranteed for 2027/28. Always check the official linked instructions for current status and all award conditions.</p>
+  <p><a href="{{ collection.source_url | escape }}" target="_blank" rel="noopener noreferrer">Official programme directory ↗</a>{% if collection.discovery_url %} · <a href="{{ collection.discovery_url | escape }}" target="_blank" rel="noopener noreferrer">Original jobs.ac.uk search ↗</a>{% endif %}</p>
+</div>
+<script src="/assets/js/birmingham-phds.js?v=20261115" defer></script>
