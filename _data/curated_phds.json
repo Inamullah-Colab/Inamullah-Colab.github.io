@@ -727,9 +727,9 @@
     "description": "Four-year EPSRC-funded project with industry collaboration and overseas fee support.",
     "permalink": "/scholarships/ucl-efficient-ai-phd/",
     "checked_at": "2026-12-26",
-    "source_url": "https://www.ucl.ac.uk/engineering/4-year-fully-funded-studentship-efficient-and-adaptive-ai",
+    "source_url": "https://www.ucl.ac.uk/study/media/13641/download?inline=",
     "discovery_url": "https://www.jobs.ac.uk/search/computer-sciences/phd",
-    "scope": "Selected current research opportunities. Awards are competitive and project-specific. Eligibility summaries are selective; read the full requirements and funding terms.",
+    "scope": "The full UELA catalogue lists 133 proposals, including 46 collaborative projects that may accept international fee-status candidates. The 87 standard projects are Home-only. Approximately 50 total awards are expected, with up to 15 international offers across collaborative projects; this is a cap, not a reserved quota. The linked official programme directory is the collaborative-project catalogue. Confirm each project's eligibility and full award terms.",
     "projects": [
       {
         "id": "ucl-efficient-ai-phd",
@@ -739,7 +739,7 @@
         "deadline_kind": "fixed",
         "deadline_label": "2027-01-08",
         "title": "Efficient and adaptive AI",
-        "reference": "UELA 2027/28",
+        "reference": "2531cc1057 (UELA 2027/28)",
         "url": "https://www.ucl.ac.uk/engineering/4-year-fully-funded-studentship-efficient-and-adaptive-ai",
         "application_url": "https://www.ucl.ac.uk/study/doctoral-school/funding/epsrc-doctoral-funding/epsrc-prospective-doctoral-students/ucl-epsrc-doctoral-landscape-award-uela-studentships",
         "extra_source": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/electronic-and-electrical-engineering-mphilphd",
@@ -748,10 +748,10 @@
         "deadline_iso": "2027-01-08T12:00:00Z",
         "summary": "Research mathematically grounded resource-aware learning, efficient generative modelling and adaptive acquisition, with a MediaTek placement.",
         "funding": "Four years; Home tuition plus UCL fee-gap award for selected international students, enhanced stipend expected around £26,022 and research support.",
-        "eligibility": "Home and overseas applicants; international awards limited to 30% of UELA cohort (around 15 out of 50 awards).",
+        "eligibility": "Home and overseas applicants for this collaborative project. Overseas-fee applicants may apply only to eligible collaborative projects; the full competition allows a maximum of 15 international offers from about 50 awards.",
         "requirements": "Relevant master's or at least upper-second bachelor’s equivalent; strong maths/computing/engineering, programming and ML interest; UCL English Level 1.",
         "supervisors": "Dr Sattar Vakili and MediaTek Research",
-        "application": "Use the UELA 2027/28 application portal, not the later standard course deadline. Review instructions and reference timing; projects may be withdrawn."
+        "application": "Use the UELA 2027/28 portal, not the later standard course deadline. Select up to three projects; two references must be submitted by 8 January at noon UK time. Projects may be withdrawn."
       }
     ]
   },
