@@ -2,7 +2,7 @@
 (() => {
   const config=window.GRADE_DEMO_CONFIG;
   const $=id=>document.getElementById(id);
-  const state={cases:[],caseId:'grade-2',connected:false,busy:false,controller:null,predictionId:null,uploading:false,previewURL:null,report:null,imported:false,provider:'local',previousQuestions:[]};
+  const state={cases:[],caseId:'grade-2',connected:false,busy:false,controller:null,predictionId:null,uploading:false,previewURL:null,report:null,imported:false,provider:'local',previousQuestions:[],imageChat:false,visionOnly:false};
   const shortLabels=['No DR','Mild','Moderate','Severe','Proliferative'];
   const subLabels=['Grade 0','Grade 1','Grade 2','Grade 3','Grade 4'];
   const base=config.backendURL.replace(/\/$/,'');
@@ -12,9 +12,10 @@
     $('connection').querySelector('span').textContent=message;
   }
   function controls() {
-    const unavailable=state.imported||!state.connected||state.busy||state.uploading||(!state.caseId&&!state.predictionId);
+    const unavailable=state.imported||!state.connected||state.busy||state.uploading||(!state.predictionId);
     $('question').disabled=unavailable;
     $('upload-button').disabled=!state.connected||state.busy||state.uploading||!$('retinal-file').files.length;
+    $('vision-upload').disabled=!state.imageChat||!state.connected||state.busy||state.uploading||!$('retinal-file').files.length;
     $('retinal-file').disabled=state.busy||state.uploading;
     $('send').disabled=unavailable||!$('question').value.trim();
     document.querySelectorAll('[data-question]').forEach(b=>b.disabled=unavailable);
@@ -25,6 +26,7 @@
     if(state.imported){connection('Saved report · local viewer');$('retry').hidden=true;}
     $('screening-file').disabled=state.busy||state.uploading;
     $('upload-button').hidden=state.imported||!$('retinal-file').files.length;
+    $('vision-upload').hidden=state.imported||!$('retinal-file').files.length;
     syncDashboard();
   }
   function message(role,text,reference=null,references=[],parts=null,documents=[]) {
@@ -70,7 +72,7 @@
       if(config.transport==='gradio'&&!data.named_endpoints?.['/explain'])throw new Error('The live explanation endpoint is not ready.');
       if(config.transport!=='gradio'&&!data.ready)throw new Error('The model is still loading.');
       const enabled=Boolean(data.providers?.openai?.available);$('openai-option').disabled=!enabled;$('openai-option').textContent=enabled?'OpenAI + cited search':'OpenAI + cited search (unavailable)';if(!enabled){state.provider='local';$('assistant-provider').value='local';}providerNote();
-      state.connected=true;connection('Live model connected','online');
+      state.imageChat=data.image_chat===true;state.connected=true;connection('Live model connected','online');
     } catch (_) {
       connection('Backend unavailable','offline');$('retry').hidden=false;
     } finally {clearTimeout(timer);controls();}
@@ -100,24 +102,24 @@
     }
   }
   async function ask(question) {
-    question=question.trim();if(!question||state.imported||state.busy||state.uploading||!state.connected||(!state.caseId&&!state.predictionId))return;
+    question=question.trim();if(!question||state.imported||state.busy||state.uploading||!state.connected||(!state.predictionId))return;
     state.busy=true;state.controller=new AbortController();controls();message('user',question);$('question').value='';
     const timer=setTimeout(()=>state.controller.abort(),600000);
     try {
       let result;
       if(config.transport==='gradio')result=await gradio(question,state.caseId,state.controller.signal);
       else {
-        const response=await fetch(base+'/api/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({...(state.predictionId?{question,prediction_id:state.predictionId}:{question,case_id:state.caseId}),provider:state.provider,...(state.provider==='openai'?{previous_questions:state.previousQuestions.slice(-2)}:{})}),signal:state.controller.signal});
+        const response=await fetch(base+'/api/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({...(state.predictionId?{question,prediction_id:state.predictionId}:{question,case_id:state.caseId}),provider:state.provider,previous_questions:state.previousQuestions.slice(-2)}),signal:state.controller.signal});
         if(!response.ok){const detail=await response.json().catch(()=>({}));throw new Error(detail.detail||'The live backend could not answer. Please retry shortly.');}
         result=await response.json();
       }
       if(result.live_llm!==true||typeof result.answer!=='string'||(state.predictionId?result.prediction_id!==state.predictionId||result.example_context!==false:result.case_id!==state.caseId))throw new Error('The backend response did not match the selected live example.');
-      message('assistant',result.answer,result.reference,result.references||[],result.answer_parts,result.document_sources);state.previousQuestions.push(question);state.previousQuestions=state.previousQuestions.slice(-2);
+      message('assistant',(result.image_provided_to_chat===true?'Unverified research interpretation of the uploaded image\n\n':'')+result.answer,result.reference,result.references||[],result.answer_parts,result.document_sources);state.previousQuestions.push(question);state.previousQuestions=state.previousQuestions.slice(-2);
     } catch(error) {
       message('error',error.name==='AbortError'?'This request timed out while waiting for the hosted model. You can retry; no saved answer has been substituted.':error.message);
     } finally {clearTimeout(timer);state.busy=false;state.controller=null;controls();$('question').focus();}
   }
-  function providerNote(){ $('provider-note').textContent=state.provider==='openai'?'OpenAI mode sends your question and numeric grading context to OpenAI. Retinal photographs and patient records are not sent. Searches and answers use the server’s paid allowance.':'Local mode uses the curated research library. OpenAI web search is not used.'; }
+  function providerNote(){ $('provider-note').textContent=state.provider==='openai'?'OpenAI mode sends your question and numeric grading context to OpenAI. Retinal photographs and patient records are not sent. Searches and answers use the server’s paid allowance.':'The local VLM receives your uploaded photograph and available report measurements. Images stay in server memory for up to 30 minutes. No paid model API is used.'; }
   $('assistant-provider').addEventListener('change',()=>{state.provider=$('assistant-provider').value;providerNote();});
   function mapLegend(asset) {
     const legend=document.createElement('div');legend.className='map-legend';
@@ -212,6 +214,25 @@
       controls();
     } catch(error){$('report-status').textContent='Report could not be loaded: '+error.message;}
   }
+  async function uploadVisualImage() {
+    const file=$('retinal-file').files[0];
+    if(!file||!state.connected||!state.imageChat||state.busy||state.uploading)return;
+    if(file.size>10*1024*1024){$('upload-status').textContent='Choose a file no larger than 10 MB.';return;}
+    state.uploading=true;state.predictionId=null;state.caseId=null;state.report=null;state.imported=false;state.visionOnly=false;state.previousQuestions=[];
+    $('image-result').hidden=true;$('evidence-panel').hidden=true;$('chat-log').replaceChildren();controls();
+    try {
+      const response=await fetch(base+'/api/vision/upload',{method:'POST',headers:{'Content-Type':file.type||'application/octet-stream'},body:file,signal:AbortSignal.timeout(60000)});
+      const data=await response.json();
+      if(!response.ok)throw new Error(data.detail||'Image upload failed.');
+      if(data.vision_only!==true||typeof data.prediction_id!=='string'||!/^[A-Za-z0-9_-]{40,64}$/.test(data.prediction_id))throw new Error('Invalid visual upload response.');
+      state.predictionId=data.prediction_id;state.visionOnly=true;
+      $('upload-status').textContent='Photograph uploaded. You can now ask visual questions. This action does not generate a DR grade.';
+      message('assistant','Your photograph is ready. Ask about visible retinal features, the research workflow, or general eye and systemic-health concepts. Visual answers are research output requiring clinical review.');
+      $('question').placeholder='Ask about the uploaded retinal image…';
+    } catch(error){$('upload-status').textContent=error.message;}
+    finally{state.uploading=false;controls();$('question').focus();}
+  }
+  $('vision-upload').addEventListener('click',uploadVisualImage);
   $('report-file').addEventListener('change',importSavedReport);
   $('download-report').addEventListener('click',()=>{if(!state.report)return;const url=URL.createObjectURL(new Blob([JSON.stringify(state.report,null,2)],{type:'application/json'}));const link=document.createElement('a');link.href=url;link.download='retinal-evidence-report.json';link.click();setTimeout(()=>URL.revokeObjectURL(url),5000);});
   async function uploadImage(event) {
@@ -219,7 +240,7 @@
     if(!file||state.busy||state.uploading||!state.connected)return;
     state.imported=false;state.previousQuestions=[];$('question').placeholder='Ask about this grading result…';
     if(file.size>10*1024*1024){$('upload-status').textContent='Choose a file no larger than 10 MB.';return;}
-    state.uploading=true;state.caseId=null;state.predictionId=null;$('image-result').hidden=true;$('evidence-panel').hidden=true;state.report=null;
+    state.uploading=true;state.caseId=null;state.predictionId=null;state.visionOnly=false;state.visionOnly=false;$('image-result').hidden=true;$('evidence-panel').hidden=true;state.report=null;
     document.querySelectorAll('.grade-choice').forEach(b=>b.setAttribute('aria-pressed','false'));
     $('chat-log').replaceChildren();$('probability').textContent='—';
     document.querySelector('.profile').style.setProperty('--score','0%');controls();
@@ -272,7 +293,7 @@
     const file=$('retinal-file').files[0];$('image-preview').hidden=!file;
     if(file){
       state.imported=false;state.previousQuestions=[];$('question').placeholder='Ask about this grading result…';connection(state.connected?'Live model connected':'Backend unavailable',state.connected?'online':'offline');state.previewURL=URL.createObjectURL(file);$('image-preview').src=state.previewURL;
-      state.caseId=null;state.predictionId=null;$('image-result').hidden=true;$('evidence-panel').hidden=true;state.report=null;
+      state.caseId=null;state.predictionId=null;state.visionOnly=false;$('image-result').hidden=true;$('evidence-panel').hidden=true;state.report=null;
       document.querySelectorAll('.grade-choice').forEach(b=>b.setAttribute('aria-pressed','false'));
       $('chat-log').replaceChildren();message('assistant','New photograph selected. Choose Analyze retinal image to extract X1–X4 and obtain its grading result.');
       $('probability').textContent='—';document.querySelector('.profile').style.setProperty('--score','0%');
@@ -308,7 +329,8 @@
         const probability=result.class_probabilities[result.predicted_grade];
         $('interpretation-text').textContent=`${state.imported?'The saved report records':'The image model predicts'} grade ${result.predicted_grade} (${shortLabels[result.predicted_grade]}), with ${(100*probability).toFixed(1)}% model probability. This score is uncalibrated and does not confirm a diagnosis. Explore the vessel maps, evidence views and measurements below, then use the assistant to understand them.`;
       }else $('interpretation-text').textContent=result.reason||'No grade was produced because the required measurements were incomplete.';
-    }else if(state.uploading)$('interpretation-text').textContent='The pipeline is checking image quality and extracting the required evidence. A result will only be shown when processing completes.';
+    }else if(state.visionOnly)$('interpretation-text').textContent='Your uploaded photograph is ready for visual questions. The local VLM receives the image with each question. No DR grade or expert lesion segmentation has been produced by this action.';
+    else if(state.uploading)$('interpretation-text').textContent='The pipeline is checking image quality and extracting the required evidence. A result will only be shown when processing completes.';
     else if(example)$('interpretation-text').textContent=`An illustrative grade ${example.grade} chat context is selected. There is no associated retinal photograph and no image analysis has been performed for this example.`;
     else $('interpretation-text').textContent=file?'Image selected. Analyze it with the connected backend, or process it in the free Colab notebook and open its downloaded report here.':'Choose one file above: a retinal JPG/PNG for analysis, or a Colab JSON report for immediate local viewing.';
     document.querySelectorAll('.grade-scale [data-grade]').forEach(item=>item.classList.toggle('selected',Boolean(graded)&&Number(item.dataset.grade)===result.predicted_grade));
@@ -353,7 +375,7 @@
         const button=document.createElement('button');button.type='button';button.className='grade-choice';button.dataset.case=c.id;button.setAttribute('aria-pressed','false');
         const number=document.createElement('span');number.className='grade-number';number.textContent=c.grade;
         const text=document.createElement('span');const strong=document.createElement('strong');strong.textContent=shortLabels[c.grade];const small=document.createElement('small');small.textContent=subLabels[c.grade];text.append(strong,small);button.append(number,text);button.addEventListener('click',()=>choose(c.id));$('grade-options').append(button);
-      });state.caseId=null;document.querySelector('.profile').style.setProperty('--score','0%');message('assistant','Upload a retinal photograph and select Analyze retinal image. The trained model will extract X1–X4 and predict a grade; I will then explain that actual result. You can also open the illustrative examples to explore the chat.');await checkConnection();
+      });state.caseId=null;document.querySelector('.profile').style.setProperty('--score','0%');message('assistant','Upload a retinal photograph, then select Ask about image for visual questions, or Analyze image for the existing DR grading pipeline. Questions are enabled only after an image upload.');await checkConnection();
     } catch(error) {connection('Examples unavailable','offline');message('error',error.message);}
   }
   $('chat-form').addEventListener('submit',event=>{event.preventDefault();ask($('question').value);});
