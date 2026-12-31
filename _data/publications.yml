@@ -1,3 +1,21 @@
+- title: "Measuring lesion\u2013vascular context for diabetic retinopathy grading\
+    \ and retinal phenotyping"
+  slug: lesion-vascular-context
+  date: '2026-11-19'
+  year: 2026
+  type: preprints
+  venue: "Research Square \xB7 Inam Ullah and Shoaib Jameel"
+  status: Preprint
+  image: /images/lesion-vascular-workflow.jpg
+  summary: We measured how close retinal lesions were to nearby blood vessels in 2,874
+    photographs. The anatomical graph improved overall grading agreement but detected
+    fewer proliferative cases than the structured model.
+  citation_key: lesion_vascular_rs_2026
+  links:
+  - label: Read on Research Square
+    url: https://www.researchsquare.com/article/rs-11777044/v1
+  - label: "Figure 1 \xB7 CC BY 4.0"
+    url: https://creativecommons.org/licenses/by/4.0/
 - title: "Integrated Oculomics and Lipidomics Characterise Cross-Sectional Retinal\u2013\
     Lipidomic Associations in a Generally Healthy Biobank Population"
   slug: integrated-oculomics-lipidomics-microvascular-metabolic-signatures
@@ -78,6 +96,38 @@
   links:
   - label: arXiv PDF
     url: https://arxiv.org/pdf/2606.24488
+- title: "RetiSEM: Domain-Constrained Causal Modelling of Systemic\u2013Retinal\u2013\
+    Vascular Pathways for Precision Medicine"
+  slug: retisem-systemic-retinal-vascular
+  date: '2026'
+  year: 2026
+  type: preprints
+  venue: "SSRN \xB7 Inam Ullah, Adeel Aslam and Shoaib Jameel"
+  status: Preprint
+  image: /images/retisem-pathways-workflow.webp
+  summary: RetiSEM uses biological knowledge to model possible pathways from systemic
+    risk factors through the retina to vascular disease. The retinal and clinical
+    records lacked verified participant links, so the analysis cannot establish mediation.
+  citation_key: retisem_pathways_7889998
+  links:
+  - label: Read on SSRN
+    url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7889998
+- title: Retinal traits, circulating lipids and age-related macular degeneration in
+    a cross-cohort Mendelian randomization study
+  slug: retinal-organ-mr
+  date: '2026'
+  year: 2026
+  type: software
+  venue: "GitHub \xB7 retinal-organ-mr"
+  status: Manuscript under review
+  image: /images/retinal-mr-overview.webp
+  summary: The scripts harmonise genetic variants and effect alleles across studies.
+    They repeat the analysis with the same variants in each cohort to show how instrument
+    selection affects Mendelian randomisation estimates.
+  citation_key: retinal_organ_mr_2026
+  links:
+  - label: View code on GitHub
+    url: https://github.com/Inamullah-Colab/retinal-organ-mr
 - title: 'The Eye as a Window to Systemic Health: A Survey of Retinal Imaging from
     Classical Techniques to Oculomics'
   slug: eye-window-systemic-health-oculomics-survey
