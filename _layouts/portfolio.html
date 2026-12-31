@@ -16,7 +16,7 @@
   <link rel="stylesheet" href="/assets/css/homepage.css?v=20261108c">
   <link rel="stylesheet" href="/assets/css/site-structure.css?v=20261108-counter">
   <link rel="stylesheet" href="/assets/css/academic.css?v=systems-1">
-  {% if page.body_class == "homepage" %}<link rel="stylesheet" href="/assets/css/research-portfolio-video.css?v=systems-1">{% endif %}
+  {% if page.body_class == "homepage" %}<link rel="stylesheet" href="/assets/css/research-animation.css">{% endif %}
   {% include adsense-verification.html %}
 </head>
 <body class="{{ page.body_class | default: '' | escape }}">
@@ -28,7 +28,7 @@
   </footer>
   <div class="public-views-wrap">{% include public-views.html %}</div>
   <script src="/assets/js/portfolio-navigation.js" defer></script>
-  {% if page.body_class == "homepage" %}<script src="/assets/js/research-portfolio-video.js" defer></script>{% endif %}
+  {% if page.body_class == "homepage" %}<script src="/assets/js/research-animation.js" defer></script>{% endif %}
   {% include visitor-insights.html %}
 </body>
 </html>

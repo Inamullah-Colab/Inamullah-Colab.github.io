@@ -11,18 +11,30 @@
         <a href="https://github.com/inamullah-colab">GitHub <svg class="external-arrow" aria-hidden="true" viewBox="0 0 16 16" fill="none"><path d="M4 12 12 4M4 4h8v8" stroke="currentColor" stroke-width="1.3"/></svg></a>
         <a href="https://www.linkedin.com/in/inam-ullah-khan-a30532150/">LinkedIn <svg class="external-arrow" aria-hidden="true" viewBox="0 0 16 16" fill="none"><path d="M4 12 12 4M4 4h8v8" stroke="currentColor" stroke-width="1.3"/></svg></a></div>
     </div>
-    <figure class="hero-film">
-      <video id="research-portfolio-video" controls muted loop playsinline preload="metadata" poster="/assets/media/research-portfolio-cover.png" width="1920" height="1080" aria-label="Inam Ullah Khan's animated research portfolio: retinal vasculature, genomics, lipidomics and healthcare AI">
-        <source src="/assets/media/research-portfolio.mp4" type="video/mp4">
-        <p><a href="/assets/media/research-portfolio.mp4">Watch the research portfolio video</a>.</p>
-      </video>
+    <figure class="hero-film" aria-label="Research animation">
+      <a class="film-open" href="/assets/media/research-portfolio.gif" aria-label="Open the research animation at full size">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="/assets/media/research-portfolio-still.png">
+          <img id="research-animation" src="/assets/media/research-portfolio.gif" width="960" height="540" fetchpriority="high" alt="Animated research overview from retinal vessel mapping and diabetic retinopathy grading to lipid studies, causal models and Mendelian randomisation across cohorts.">
+        </picture>
+      </a>
       <figcaption class="hero-film-caption">
-        <span>Research film · 56 seconds</span>
+        <div class="film-tools">
+          <span>Research GIF · 1 min</span>
+          <button type="button" hidden aria-controls="research-animation">Stop</button>
+          <a href="/assets/media/research-portfolio.gif" download="Inam-Ullah-Khan-research.gif">Download GIF</a>
+        </div>
         <details class="hero-film-credits">
-          <summary>Media credits</summary>
-          <p>Retinal photograph and expert vessel annotations: Fundus-AVSeg, Deng et al. (2025), <a href="https://doi.org/10.6084/m9.figshare.27938034.v2">dataset v2</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Crops, colours and motion adapted. This is a public dataset example; the motion is illustrative, not measured blood flow. Molecular and organ animations are conceptual.</p>
-          <p>Music: <a href="https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100163">Meditation Impromptu 01 — Kevin MacLeod</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. One continuous excerpt, edited with volume adjustment and fades.</p>
-          <p>RetinalInsight is a research prototype. The film does not present clinically validated diagnostic outputs.</p>
+          <summary>Explore the research</summary>
+          <p>The vessels, lesions and organs are schematic illustrations. The grading results and genetic estimates come from the studies below.</p>
+          <ul>
+            <li><a href="/publications/#eye-window-systemic-health-oculomics-survey">Retinal imaging survey</a> and vessel measurements</li>
+            <li>Ensemble learning with <a href="/publications/#data-diversity-cnn-ensemble-diabetic-retinopathy">diverse training data</a> and <a href="/publications/#diversity-cnn-ensembles-data-imbalance-scarcity">different model architectures</a></li>
+            <li><a href="/retinal-grade-chat/">RetinalInsight</a>, <a href="/publications/#dual-edge-spatial-jacobian-image-graph-framework-interpretable-dr-grading">dual-edge graphs</a> and <a href="/publications/#lesion-vascular-context">lesion–vessel analysis</a></li>
+            <li>Blood lipids and retinal traits in <a href="/publications/#retinal-lipidomics-associations-candidate-biomarkers">MICAD</a> and <a href="/publications/#integrated-oculomics-lipidomics-microvascular-metabolic-signatures">Scientific Reports</a></li>
+            <li><a href="/publications/#retisem-generalising-causal-models-fragmented-biomedical-data">RetiSEM</a>, <a href="/publications/#retisem-systemic-retinal-vascular">counterfactual mediation</a> and <a href="/publications/#causal-retigraph-cross-cohort-retinal-support-same-subject-pathway-analysis-dr">Causal-RetiGraph</a></li>
+            <li><a href="https://github.com/Inamullah-Colab/retinal-organ-mr">Mendelian randomisation code</a> and <a href="https://github.com/Inamullah-Colab/retinal-organ-mr/blob/main/WORKFLOW.md">cohort comparisons</a> from the manuscript under review</li>
+          </ul>
         </details>
       </figcaption>
     </figure>
