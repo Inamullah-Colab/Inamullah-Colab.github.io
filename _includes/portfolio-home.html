@@ -28,10 +28,39 @@
   </div>
 </section>
 <div class="wrap">
-<section class="research-statement" aria-labelledby="research-statement-title">
-  <div><p class="eyebrow">Research focus</p><h2 id="research-statement-title">Reading the vessels<br>in the <em>retina</em></h2></div>
-  <div><p class="intro">I compare measurements of retinal blood vessels with lipid levels in the blood. I also build tools to check whether the areas highlighted by an AI model overlap with visible signs of diabetic retinopathy.</p>
-  <div class="actions"><a class="button primary" href="/retinal-grade-chat/">Try RetinalInsight <span aria-hidden="true">↓</span></a><a class="button" href="/cv/">View my CV <span aria-hidden="true"><svg class="external-arrow" aria-hidden="true" viewBox="0 0 16 16" fill="none"><path d="M4 12 12 4M4 4h8v8" stroke="currentColor" stroke-width="1.3"/></svg></span></a></div><p class="availability">Exploring academic and industry research opportunities</p></div>
+<section id="research-focus" class="research-statement" aria-labelledby="research-statement-title">
+  <div class="focus-overview">
+    <p class="eyebrow">Research focus</p>
+    <h2 id="research-statement-title">The retina and <em>systemic health</em></h2>
+    <p class="intro">Do changes in retinal blood vessels reflect disease elsewhere in the body, or could they contribute to it? I study connections between the eye, heart and kidneys.</p>
+    <div class="actions"><a class="button primary" href="/retinal-grade-chat/">Try RetinalInsight <span aria-hidden="true">→</span></a><a class="button" href="/cv/">View my CV <span aria-hidden="true"><svg class="external-arrow" aria-hidden="true" viewBox="0 0 16 16" fill="none"><path d="M4 12 12 4M4 4h8v8" stroke="currentColor" stroke-width="1.3"/></svg></span></a></div><p class="availability">Exploring academic and industry research opportunities</p>
+  </div>
+  <div class="focus-topics">
+    <div>
+      <h3>Retinal imaging and AI</h3>
+      <p>I compare retinal vessel measurements with blood lipid levels. I also build tools to check whether an AI model highlights visible signs of diabetic retinopathy and how those lesions relate to nearby vessels.</p>
+      <div class="focus-sources">
+        <a href="https://www.nature.com/articles/s41598-026-74898-2">Lipidomics study</a>
+        <a href="https://www.researchsquare.com/article/rs-11777044/v1">Lesion–vessel preprint</a>
+      </div>
+    </div>
+    <div>
+      <h3>Genomics and Mendelian randomisation</h3>
+      <p>I match traits and align effect alleles across cohorts to harmonise summary statistics from genome-wide association studies. I use colocalisation to check for shared genetic signals. My pilot study used genetic variants as instrumental variables to test whether retinal artery width affects coronary risk. The result was inconclusive.</p>
+      <div class="focus-sources">
+        <a href="https://github.com/Inamullah-Colab/retinal-organ-mr">Mendelian randomisation code</a>
+        <a href="https://github.com/Inamullah-Colab/retinal-organ-mr/blob/main/WORKFLOW.md#instrument-assumptions-and-interpretation">Workflow and instrument assumptions</a>
+      </div>
+    </div>
+    <div>
+      <h3>Counterfactual mediation</h3>
+      <p>I examine pathways linking blood glucose, retinal traits and kidney function. In RetiSEM, I use counterfactuals to define direct and indirect effects and state the statistical assumptions needed to identify them. I prove that strict ordering prevents cycles and derive a formula for the total effect as a finite sum over paths in the linear model.</p>
+      <div class="focus-sources">
+        <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7889998">RetiSEM theory and proofs</a>
+        <a href="https://arxiv.org/abs/2607.05204">Causal-RetiGraph pathway analysis</a>
+      </div>
+    </div>
+  </div>
 </section>
 <nav class="research-index" aria-label="Explore research questions"><span>PROJECTS</span><a href="#project-retisem">01 / RetiSEM</a><a href="#project-lipidomics">02 / Lipidomics</a><a href="#project-retigraph">03 / Causal-RetiGraph</a><a href="#retinalinsight-project">04 / RetinalInsight</a></nav>
 

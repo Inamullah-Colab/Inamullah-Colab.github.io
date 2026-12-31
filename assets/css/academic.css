@@ -71,6 +71,23 @@ body a:focus-visible, .homepage a:focus-visible, body .menu-toggle:focus-visible
   .site-header.wrap #main-navigation.is-open { flex-direction: column; align-items: flex-start; gap: 16px; padding: 13px 0; }
 }
 
+/* Research focus: source links stay with the question they address. */
+.homepage .focus-overview .intro { max-width: 43ch; margin: 22px 0 26px; }
+.homepage .focus-overview h2 em { display: block; }
+.focus-topics > div + div { margin-top: 24px; padding-top: 24px; border-top: 1px solid var(--line); }
+.focus-topics h3 { margin: 0 0 8px; font: 620 clamp(19px, 1.55vw, 22px)/1.3 var(--text); letter-spacing: -.025em; }
+.focus-topics p { font-size: 17px; color: #354e63; margin: 0; line-height: 1.65; }
+.focus-sources { display: flex; flex-wrap: wrap; gap: 6px 22px; margin-top: 10px; }
+.focus-sources a { color: var(--accent); font-size: 15px; line-height: 1.7; font-weight: 550; text-underline-offset: .22em; }
+.focus-sources a:hover { color: var(--navy); }
+@media (min-width: 851px) {
+  .homepage .research-statement { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: clamp(40px, 6vw, 96px); }
+}
+@media (max-width: 850px) {
+  .homepage .focus-overview .intro { max-width: 65ch; margin-block: 16px 20px; }
+  .focus-topics { border-top: 1px solid var(--line); padding-top: 25px; }
+}
+
 /* Research, figures and publication lists */
 .homepage .eyebrow, .homepage .project .number, .homepage .research-index > span {
   font: 650 12px/1.6 var(--text);
