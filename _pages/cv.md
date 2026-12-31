@@ -15,7 +15,7 @@ author_profile: false
   <div class="cv-folio">
     <header class="cv-identity">
       <div class="cv-name"><h1>Inam Ullah Khan</h1><p>AI researcher and computational scientist</p><p>PhD researcher in Computer Science, University of Southampton</p></div>
-      <div class="cv-contact"><span>Southampton, UK</span><a href="mailto:inamullahk756@gmail.com">inamullahk756@gmail.com</a><a href="tel:+923025562624">+92 302 556 2624</a></div>
+      <div class="cv-contact"><span>Southampton, UK</span><a href="mailto:i1n23@soton.ac.uk">i1n23@soton.ac.uk</a><a href="tel:+923025562624">+92 302 556 2624</a></div>
       <div class="cv-links"><a href="https://inamullah-colab.github.io/">Website</a><a href="https://scholar.google.com/citations?user=PRKY9rYAAAAJ&amp;hl=en">Google Scholar</a><a href="https://orcid.org/0000-0001-9488-035X">ORCID</a><a href="https://github.com/Inamullah-Colab">GitHub</a><a href="https://www.linkedin.com/in/inam-ullah-a30532150/">LinkedIn</a></div>
       <p class="cv-summary">I study why people with similar risk factors develop different complications. I combine interpretable machine learning and causal inference with medical imaging, clinical measurements, genomics, metabolomics and lipidomics. I use the retina to study how disease affects small blood vessels across organ systems.</p>
     </header>

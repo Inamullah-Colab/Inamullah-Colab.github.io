@@ -13,21 +13,27 @@
   <meta property="og:image" content="{{ page.image | default: '/images/Profile_pic.jpg' | absolute_url }}">
   <link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/assets/css/portfolio.css">
-  <link rel="stylesheet" href="/assets/css/homepage.css?v=20261108c">
+  {% unless page.body_class == "homepage" %}<link rel="stylesheet" href="/assets/css/homepage.css?v=20261108c">{% endunless %}
   <link rel="stylesheet" href="/assets/css/site-structure.css?v=20261108-counter">
   <link rel="stylesheet" href="/assets/css/academic.css?v=systems-2">
   {% if page.body_class == "cv-page" %}<link rel="stylesheet" href="/assets/css/cv.css?v=20261231">{% endif %}
-  {% if page.body_class == "homepage" %}<link rel="stylesheet" href="/assets/css/research-animation.css">{% endif %}
+  {% if page.body_class == "homepage" %}
+  <link rel="stylesheet" href="/assets/css/portfolio-home.css?v=1">
+  <link rel="stylesheet" href="/assets/css/research-animation.css?v=2">
+  {% endif %}
   {% include adsense-verification.html %}
 </head>
 <body class="{{ page.body_class | default: '' | escape }}">
   {% include site-header.html %}
-  <main id="main" class="wrap">{{ content }}</main>
+  <main id="main" class="wrap">
+    {{ content }}
+    {% if page.body_class == "homepage" %}<div class="public-views-wrap">{% include public-views.html %}</div>{% endif %}
+  </main>
   <footer class="site-footer wrap">
     <p>Inam Ullah Khan <span>Southampton, United Kingdom</span></p>
     <nav aria-label="Footer navigation"><a href="/services/">Collaboration</a><a href="/resources/">Resources</a><a href="/privacy/">Privacy</a><a href="/sitemap/">Site guide</a><a href="/publisher/">Owner tools</a></nav>
   </footer>
-  <div class="public-views-wrap">{% include public-views.html %}</div>
+  {% unless page.body_class == "homepage" %}<div class="public-views-wrap">{% include public-views.html %}</div>{% endunless %}
   <script src="/assets/js/portfolio-navigation.js" defer></script>
   {% if page.body_class == "homepage" %}<script src="/assets/js/research-animation.js" defer></script>{% endif %}
   {% include visitor-insights.html %}
