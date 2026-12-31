@@ -2,8 +2,8 @@
 layout: portfolio
 body_class: homepage
 permalink: /
-title: "Interpretable AI for Healthcare"
-description: "Inam Ullah Khan is a Computer Science PhD researcher at Southampton working on interpretable AI, retinal imaging, and multimodal biomedical data."
+title: "AI Researcher & Computational Scientist"
+description: "Inam Ullah Khan is an AI researcher and computational scientist at the University of Southampton studying how organ systems interact and why health outcomes vary between people."
 author_profile: false
 redirect_from:
   - /about/

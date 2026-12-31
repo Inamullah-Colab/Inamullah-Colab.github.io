@@ -25,7 +25,14 @@
   letter-spacing: -.042em;
   color: var(--aqua);
 }
-.lead-links { display: flex; gap: 16px 25px; flex-wrap: wrap; align-items: center; margin: 32px 0; }
+.lead-intro {
+  max-width: 54ch;
+  margin: 20px 0 0;
+  font-size: clamp(16px, 1.24vw, 18px);
+  line-height: 1.6;
+  color: #e0ebf4;
+}
+.lead-links { display: flex; gap: 16px 25px; flex-wrap: wrap; align-items: center; margin: 24px 0; }
 .lead-links a {
   display: inline-flex;
   align-items: center;
