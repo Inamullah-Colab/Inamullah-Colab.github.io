@@ -61,8 +61,8 @@ body a:focus-visible, .homepage a:focus-visible, body .menu-toggle:focus-visible
 @media (min-width: 1001px) {
   .homepage .site-header nav, .site-header.wrap nav { width: auto; gap: clamp(16px, 2vw, 32px); }
 }
-@media (max-width: 430px) {
-  .site-header.wrap .wordmark-name small { max-width: 14em; text-wrap: balance; }
+@media (max-width: 450px) {
+  .site-header.wrap .wordmark-name small { max-width: 12em; text-wrap: balance; }
 }
 @media (max-width: 620px) {
   body .site-header.wrap { padding-block: 15px; gap: 8px; }
