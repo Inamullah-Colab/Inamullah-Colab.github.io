@@ -1,147 +1,135 @@
 ---
-layout: portfolio-page
-description: "Education, experience, technical skills and academic service."
+layout: portfolio
+body_class: cv-page
 title: "Curriculum Vitae"
+description: "Inam Ullah Khan’s research, education, publications, software and teaching in AI and computational health at the University of Southampton."
 permalink: /cv/
 author_profile: false
 ---
 
-<div class="cv-academic-header">
-  <h2>Inam Ullah Khan</h2>
-  <p>PhD Student, Computer Science (AI for Healthcare) | University of Southampton</p>
-  <div class="cv-contact-grid">
-    <span>Southampton, UK</span>
-    <span><a href="mailto:inamullahk756@gmail.com">inamullahk756@gmail.com</a></span>
-    <span>+92 3025562624</span>
-    <span><a href="https://www.linkedin.com/in/inam-ullah-khan-a30532150/">LinkedIn</a></span>
-  </div>
+<div class="cv-toolbar">
+  <nav aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">Curriculum vitae</span></nav>
+  <a class="cv-download" href="/files/Inam_Ullah_Khan_CV.pdf" download><svg aria-hidden="true" width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v10m-4-4 4 4 4-4M3 13v4h14v-4"/></svg>Download PDF</a>
 </div>
-
-## Research Interests
-
-Artificial Intelligence, Machine Learning, Deep Learning, Computer Vision, Medical Imaging, Oculomics, Bioinformatics, Genomics, Precision Medicine, Interpretable and Causal ML, Mathematical and Statistical Modelling.
-
-## Education
-
-**University of Southampton, United Kingdom**  
-*Sep 2024 - Present*  
-PhD in Computer Science (Artificial Intelligence)  
-Research topic: *AI-Driven Oculomics for Unveiling Non-Invasive Cardiovascular Biomarkers.*  
-Supervisor: Dr. Shoaib Jameel.
-
-**Kohat University of Science and Technology, Pakistan**  
-*Oct 2018 - Jan 2022*  
-MSc Computer Science (Artificial Intelligence), GPA: 3.24/4.00  
-Thesis: *Analyzing the Role of Diversity in Convolutional Neural Networks Based Homogeneous Ensemble Model for Imbalanced Data Classification.*
-
-**Virtual University, Pakistan**  
-*Mar 2016 - Oct 2018*  
-Master in Computer Science, GPA: 3.29/4.00
-
-**University of Sargodha, Pakistan**  
-*Sep 2013 - Mar 2016*  
-BSc (Physics, Mathematics, Computer Science)
-
-**KRL Institute of Technology, Pakistan**  
-*Aug 2007 - Jul 2010*  
-DAE (Civil), Grade: 76%
-
-**Muslim Public High School Khar, Pakistan**  
-*Mar 2002 - Aug 2007*  
-SSC (Science), Grade: 74%
-
-## Academic Experience
-
-**University of Southampton, United Kingdom**  
-*Sep 2024 - Present*
-- PhD Researcher / Research Assistant: retinal imaging, lipidomics, and clinical data integration for cardiovascular biomarkers.
-- Teaching support:
-  - **COMP:** `COMP1314` - Data Management, `COMP1202` - Programming I (Java)
-  - **COMP:** `COMP1312` - Programming I (Python/C)
-  - **AICE:** `AICE1003` - High-Level Programming (Python), `AICE1005` - Algorithms and Analysis
-  - **AICE:** `AICE1006` - Data Analytics, `AICE1008` - Mathematics for Artificial Intelligence and Computer Engineering (II)
-  - **ELEC:** `ELEC1300` - Part One Laboratory Programme, `ELEC1312` - C Programming Laboratories
-  - **ELEC:** `ELEC6213` - Image Processing
-- Instructor / Helper, Southampton Research Software Group training (SUSAI).
-- Invigilator duties: examination invigilation, student identity/compliance checks, timing control, script collection, and exam-room protocol support.
-
-**Kohat University of Science and Technology, Pakistan**  
-*Jan 2021 - Jan 2022*
-- Research Assistant: data curation, model training, and manuscript drafting.
-
-## Industry Experience
-
-**Shan Construction Company, Islamabad, Pakistan**  
-*Dec 2017 - Feb 2022*  
-Project Manager (tendering, planning, estimation, billing, client correspondence)
-
-## Publications
-
-1. Inamullah, S. Hassan, N. A. Alrajeh, E. A. Mohammed, S. Khan.  
-   **Data Diversity in Convolutional Neural Network Based Ensemble Model for Diabetic Retinopathy.**  
-   *Biomimetics* 8(2), 2023: 187.  
-   <https://www.mdpi.com/2313-7673/8/2/187/html>
-
-2. Inamullah, S. Hassan, S. B. Belhaouari, I. Amin.  
-   **Deciphering the impact of diversity in CNN-based ensembles on overcoming data imbalance and scarcity in medical datasets: A case study on diabetic retinopathy.**  
-   *Informatics in Medicine Unlocked* 49 (2024): 101557.  
-   <https://www.sciencedirect.com/science/article/pii/S2352914824001138>
-
-3. Inamullah, I. Razzak, S. Jameel.  
-   **The Eye as a Window to Systemic Health: A Survey of Retinal Imaging from Classical Techniques to Oculomics.**  
-   *Journal of Precision Medicine and Health Disease* (2025): 100023.  
-   <https://www.sciencedirect.com/science/article/pii/S305063282500023X>
-
-4. Inamullah, et al.  
-   **Integrated Oculomics and Lipidomics Characterise Cross-Sectional Retinal–Lipidomic Associations in a Generally Healthy Biobank Population.**<br>
-   *Published in Scientific Reports (Nature Portfolio) on 27 October 2026.*<br>
-   Published article: <https://www.nature.com/articles/s41598-026-74898-2><br>
-   Citations: {{ site.data.citations.papers.scirep_preprint_2025.count | default: 0 }}<br>
-   This study characterises cross-sectional associations between retinal traits and lipidomic profiles in a generally healthy biobank population.
-
-## Conferences and Seminars
-
-- **AI-Driven Oculomics for Unveiling Non-Invasive Cardiovascular Biomarkers.** - Delivered an internal PhD seminar at the University of Southampton as part of the mandatory PhD seminar requirement. Supervisor: Dr. Shoaib Jameel.
-- **RetiSEM: Generalising Causal Models for Fragmented Biomedical Data** - *Accepted for oral presentation at IJCAI 2026*. arXiv PDF: <https://arxiv.org/pdf/2606.24488>
-- **Causal-RetiGraph: Cross-Cohort Retinal Support and Same-Subject Pathway Analysis for Diabetic Retinopathy** - *Under review as a conference submission in a premier biomedical and bioinformatics venue*. arXiv PDF: <https://arxiv.org/pdf/2607.05204>
-- **Dual-Edge Spatial-Jacobian Image Graph Framework for Interpretable DR Grading** - *Accepted at the UKAIRS 2026 Symposium, Emerging Research track*. UKAIRS: <https://www.ukairs.ac.uk/Home/Welcome>. Submission details: <https://www.ukairs.ac.uk/MyPapers/Details/13301>. arXiv: <https://doi.org/10.48550/arXiv.2606.24168>
-- **Retinal–Lipidomics Associations as Candidate Biomarkers for Cardiovascular Health** - *Accepted for oral presentation at MICAD 2025; published online in the Springer proceedings on 15 August 2026*, pp. 591–608. [Springer chapter](https://link.springer.com/chapter/10.1007/978-981-95-7425-4_50).
-- First Multi-Disciplinary Student Research Workshop, KUST (Mar 2021) - Presented MSc research.
-- Poster presentation: Role of soft sensors in cement and nuclear industry using deep learning (Aug 2021).
-- Final year project presentation: Learning Alphabet Android Application for Kids (Jul 2018).
-
-## Technical Skills
-
-- **Programming Languages:** Python, R (RStudio), Java, C, SQL, MATLAB, LaTeX, Bash
-- **AI/ML and Data Science:** PyTorch, TensorFlow, scikit-learn, OpenCV, NumPy, Pandas, SciPy, Matplotlib, SPSS
-- **LLM and Applied AI Workflows:** Prompt Engineering, LLM-assisted research workflows, AI-aided scientific writing and coding support
-- **Systems and Development Tools:** Linux, Git, GitHub, Jupyter, VS Code
-- **Productivity and Engineering Tools:** Microsoft Office, AutoCAD (2D/3D), TRE-based data workflow practices
-
-## Courses and Certifications
-
-- Programming Essentials in C (Cisco)
-- Introduction to IoT, Networking, and Cybersecurity (Cisco)
-- Fundamentals of Machine Learning for Healthcare (Coursera)
-- Machine Learning (Coursera, Andrew Ng)
-- Bioinformatics: Introduction and Methods (Coursera)
-
-## Awards and Funding
-
-- President's Initiative on Provision of Education Scholarship (Pakistan, 2007-2010)
-- EPSRC CDT-funded PhD, Faculty of Engineering and Physical Sciences, University of Southampton
-
-## Academic Service
-
-- PC Member / Reviewer, IEEE BIBM (Bioinformatics and Biomedicine) Conference - reviewed conference paper submissions.
-
-## Leadership and Volunteering
-
-- Team leadership roles in construction projects (2012-2022)
-- Volunteer, Act of Kindness (Islamabad, 2017-2024)
-
-## References
-
-- Dr. Shoaib Jameel, Associate Professor, University of Southampton - `M.S.Jameel@soton.ac.uk` - <https://bashthebuilder.github.io/>
-- Dr. Ernesto Elias Vidal Rosas, Lecturer, University of Southampton - `E.E.Vidal-Rosas@soton.ac.uk` - <https://www.southampton.ac.uk/people/62tttx/doctor-ernesto-elias-vidal-rosas#about>
-- Dr. Saima Hassan, Assistant Professor, KUST - `saimahassan@kust.edu.pk` - <https://www.linkedin.com/in/drsaima-hassan/?originalSubdomain=pk>
+<article class="cv-sheet" aria-label="Curriculum vitae">
+  <div class="cv-folio">
+    <header class="cv-identity">
+      <div class="cv-name"><h1>Inam Ullah Khan</h1><p>AI researcher and computational scientist</p><p>PhD researcher in Computer Science, University of Southampton</p></div>
+      <div class="cv-contact"><span>Southampton, UK</span><a href="mailto:inamullahk756@gmail.com">inamullahk756@gmail.com</a><a href="tel:+923025562624">+92 302 556 2624</a></div>
+      <div class="cv-links"><a href="https://inamullah-colab.github.io/">Website</a><a href="https://scholar.google.com/citations?user=PRKY9rYAAAAJ&amp;hl=en">Google Scholar</a><a href="https://orcid.org/0000-0001-9488-035X">ORCID</a><a href="https://github.com/Inamullah-Colab">GitHub</a><a href="https://www.linkedin.com/in/inam-ullah-a30532150/">LinkedIn</a></div>
+      <p class="cv-summary">I study why people with similar risk factors develop different complications. I combine interpretable machine learning and causal inference with medical imaging, clinical measurements, genomics, metabolomics and lipidomics. I use the retina to study how disease affects small blood vessels across organ systems.</p>
+    </header>
+    <section class="cv-section cv-role" id="experience" aria-labelledby="cv-experience">
+      <h2 id="cv-experience">Research experience</h2>
+      <div class="cv-entries">
+        <div class="cv-entry"><div class="cv-row"><h3>PhD researcher and research assistant</h3><span class="cv-date">Sep 2024 – present</span></div><p class="cv-place">University of Southampton, UK</p><ul><li>Compared retinal vessel measurements with 187 serum lipid features in 3,637 participants. After adjustment for age and sex, retinal artery width showed modest associations with 44 lipid features.</li><li>Developed RetiSEM for incomplete biomedical data. Derived a formula for total effects in ordered linear models and specified when direct and indirect effects can be identified.</li><li>Analysed 2,874 retinal photographs. Adding lesion–vessel context to a grading model increased quadratic weighted kappa from 0.764 to 0.827 on 575 test images.</li><li>Harmonised genome-wide association summary statistics across cohorts and assessed how the choice of genetic instruments affects Mendelian randomisation estimates.</li></ul></div>
+        <div class="cv-entry"><div class="cv-row"><h3>Research assistant</h3><span class="cv-date">Jan 2021 – Jan 2022</span></div><p class="cv-place">Kohat University of Science and Technology, Pakistan</p><p>Curated datasets, trained machine learning models and contributed to research manuscripts.</p></div>
+      </div>
+    </section>
+    <section class="cv-section cv-role" id="education" aria-labelledby="cv-education">
+      <h2 id="cv-education">Education</h2>
+      <div class="cv-entries">
+        <div class="cv-entry"><div class="cv-row"><h3>PhD in Computer Science (Artificial Intelligence)</h3><span class="cv-date">Sep 2024 – present</span></div><p class="cv-place">University of Southampton, UK</p><p>Oculomics and cardiovascular biomarkers. Supervised by Dr Shoaib Jameel.</p></div>
+        <div class="cv-entry"><div class="cv-row"><h3>MSc in Computer Science (Artificial Intelligence)</h3><span class="cv-date">Oct 2018 – Jan 2022</span></div><p class="cv-place">Kohat University of Science and Technology, Pakistan · GPA 3.24/4.00</p><p>Thesis on how diversity in convolutional neural network ensembles affects classification of imbalanced data.</p></div>
+        <div class="cv-entry"><div class="cv-row"><h3>Master’s degree in Computer Science</h3><span class="cv-date">Mar 2016 – Oct 2018</span></div><p class="cv-place">Virtual University, Pakistan · GPA 3.29/4.00</p></div>
+        <div class="cv-entry"><div class="cv-row"><h3>BSc in Physics, Mathematics and Computer Science</h3><span class="cv-date">Sep 2013 – Mar 2016</span></div><p class="cv-place">University of Sargodha, Pakistan</p></div>
+        <div class="cv-entry"><div class="cv-row"><h3>Diploma of Associate Engineering in Civil Engineering</h3><span class="cv-date">Aug 2007 – Jul 2010</span></div><p class="cv-place">KRL Institute of Technology, Pakistan · 76%</p></div>
+        <div class="cv-entry"><div class="cv-row"><h3>Secondary School Certificate in Science</h3><span class="cv-date">Mar 2002 – Aug 2007</span></div><p class="cv-place">Muslim Public High School Khar, Pakistan · 74%</p></div>
+      </div>
+    </section>
+    <section class="cv-section cv-line" id="funding" aria-labelledby="cv-funding">
+      <h2 id="cv-funding">Funding and awards</h2>
+      <div class="cv-entries">
+        <div class="cv-entry"><h3>EPSRC CDT studentship</h3><p>Faculty of Engineering and Physical Sciences, University of Southampton.</p></div>
+        <div class="cv-entry"><h3>Education scholarship</h3><p>President’s Initiative on Provision of Education Scholarship, Pakistan, 2007–2010.</p></div>
+      </div>
+    </section>
+  </div>
+  <div class="cv-folio">
+    <div class="cv-running" aria-hidden="true"><span>Inam Ullah Khan</span><span>Publications and research software</span></div>
+    <section class="cv-section cv-paper" id="journals" aria-labelledby="cv-journals">
+      <h2 id="cv-journals">Journal articles</h2>
+      <div class="cv-entries">
+        <div class="cv-entry"><div class="cv-row"><h3><a href="https://doi.org/10.1038/s41598-026-74898-2">Integrated oculomics and lipidomics characterise cross-sectional retinal–lipidomic associations in a generally healthy biobank population</a></h3><span class="cv-date">2026</span></div><p class="cv-citation">I. Ullah, E. E. Vidal Rosas, I. Razzak and S. Jameel <span class="cv-sep">·</span> <span>Scientific Reports · 27 October 2026</span></p></div>
+        <div class="cv-entry"><div class="cv-row"><h3><a href="https://doi.org/10.1016/j.premed.2025.100023">The eye as a window to systemic health: A survey of retinal imaging from classical techniques to oculomics</a></h3><span class="cv-date">2025</span></div><p class="cv-citation">Inamullah, I. Razzak and S. Jameel <span class="cv-sep">·</span> <span>The Journal of Precision Medicine: Health and Disease · 4, 100023</span></p></div>
+        <div class="cv-entry"><div class="cv-row"><h3><a href="https://doi.org/10.1016/j.imu.2024.101557">Deciphering the impact of diversity in CNN-based ensembles on overcoming data imbalance and scarcity in medical datasets: A case study on diabetic retinopathy</a></h3><span class="cv-date">2024</span></div><p class="cv-citation">Inamullah, S. Hassan, S. B. Belhaouari and I. Amin <span class="cv-sep">·</span> <span>Informatics in Medicine Unlocked · 49, 101557</span></p></div>
+        <div class="cv-entry"><div class="cv-row"><h3><a href="https://www.mdpi.com/2313-7673/8/2/187">Data diversity in convolutional neural network based ensemble model for diabetic retinopathy</a></h3><span class="cv-date">2023</span></div><p class="cv-citation">Inamullah, S. Hassan, N. A. Alrajeh, E. A. Mohammed and S. Khan <span class="cv-sep">·</span> <span>Biomimetics · 8(2), 187</span></p></div>
+      </div>
+    </section>
+    <section class="cv-section cv-paper" id="conferences" aria-labelledby="cv-conferences">
+      <h2 id="cv-conferences">Conference papers</h2>
+      <div class="cv-entries">
+        <div class="cv-entry"><div class="cv-row"><h3><a href="https://arxiv.org/abs/2606.24488">RetiSEM: Generalising causal models for fragmented biomedical data</a></h3><span class="cv-date">2026</span></div><p class="cv-citation">I. Ullah, I. Razzak and S. Jameel <span class="cv-sep">·</span> <span>IJCAI 2026 · Accepted for oral presentation</span></p></div>
+        <div class="cv-entry"><div class="cv-row"><h3><a href="https://link.springer.com/chapter/10.1007/978-981-95-7425-4_50">Retinal–lipidomics associations as candidate biomarkers for cardiovascular health</a></h3><span class="cv-date">2026</span></div><p class="cv-citation">I. Ullah, I. Razzak and S. Jameel <span class="cv-sep">·</span> <span>MICAD 2025 · Springer proceedings, pp. 591–608 · Accepted for oral presentation</span></p></div>
+        <div class="cv-entry"><div class="cv-row"><h3><a href="https://arxiv.org/abs/2606.24168">A dual edge spatial Jacobian image graph for interpretable diabetic retinopathy grading</a></h3><span class="cv-date">2026</span></div><p class="cv-citation">I. Ullah, I. Razzak and S. Jameel <span class="cv-sep">·</span> <span>UKAIRS 2026 Symposium · Accepted, Emerging Research track</span></p></div>
+      </div>
+    </section>
+    <section class="cv-section cv-paper" id="preprints" aria-labelledby="cv-preprints">
+      <h2 id="cv-preprints">Preprints</h2>
+      <div class="cv-entries">
+        <div class="cv-entry"><div class="cv-row"><h3><a href="https://www.researchsquare.com/article/rs-11777044/v1">Measuring lesion–vascular context for diabetic retinopathy grading and retinal phenotyping</a></h3><span class="cv-date">2026</span></div><p class="cv-citation">I. Ullah and S. Jameel <span class="cv-sep">·</span> <span>Research Square · 19 November 2026</span></p></div>
+        <div class="cv-entry"><div class="cv-row"><h3><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7889998">RetiSEM: Domain-constrained causal modelling of systemic–retinal–vascular pathways for precision medicine</a></h3><span class="cv-date">2026</span></div><p class="cv-citation">I. Ullah, A. Aslam and S. Jameel <span class="cv-sep">·</span> <span>SSRN · 7889998</span></p></div>
+        <div class="cv-entry"><div class="cv-row"><h3><a href="https://arxiv.org/abs/2607.05204">Causal-RetiGraph: Cross-cohort retinal support and same-subject pathway analysis for diabetic retinopathy</a></h3><span class="cv-date">2026</span></div><p class="cv-citation">I. Ullah, I. Razzak and S. Jameel <span class="cv-sep">·</span> <span>arXiv · 2607.05204 · Conference submission under review</span></p></div>
+      </div>
+    </section>
+    <section class="cv-section cv-line" id="software" aria-labelledby="cv-software">
+      <h2 id="cv-software">Research software</h2>
+      <div class="cv-entries">
+        <div class="cv-entry"><h3><a href="https://github.com/Inamullah-Colab/retinalinsight-dr-grading">RetinalInsight</a></h3><p>Compare a retinal photograph with model attention, vessel measurements and predicted disease grade. <a href="https://inamullah-colab.github.io/retinal-grade-chat/">Open the demo</a>.</p></div>
+        <div class="cv-entry"><h3><a href="https://github.com/Inamullah-Colab/fundus-lipidomics-oculomics">Oculomics and lipidomics</a></h3><p>Match retinal traits to serum lipid profiles and estimate age- and sex-adjusted correlations.</p></div>
+        <div class="cv-entry"><h3><a href="https://github.com/Inamullah-Colab/retinal-organ-mr">Cross-cohort Mendelian randomisation</a></h3><p>Align effect alleles and compare estimates across cohorts using shared genetic variants. The accompanying manuscript is under review.</p></div>
+      </div>
+    </section>
+  </div>
+  <div class="cv-folio">
+    <div class="cv-running" aria-hidden="true"><span>Inam Ullah Khan</span><span>Teaching, skills and service</span></div>
+    <section class="cv-section cv-line" id="teaching" aria-labelledby="cv-teaching">
+      <h2 id="cv-teaching">Teaching support at Southampton</h2>
+      <div class="cv-entries">
+        <div class="cv-entry"><h3>Computer science</h3><p>Data Management (COMP1314), Programming I in Java (COMP1202) and Programming I in Python and C (COMP1312).</p></div>
+        <div class="cv-entry"><h3>AI and computer engineering</h3><p>High-Level Programming in Python (AICE1003), Algorithms and Analysis (AICE1005), Data Analytics (AICE1006) and Mathematics for Artificial Intelligence and Computer Engineering II (AICE1008).</p></div>
+        <div class="cv-entry"><h3>Electronics</h3><p>Part One Laboratory Programme (ELEC1300), C Programming Laboratories (ELEC1312) and Image Processing (ELEC6213).</p></div>
+        <div class="cv-entry"><h3>Research training</h3><p>Helped teach Southampton Research Software Group courses (SUSAI) and invigilated examinations.</p></div>
+      </div>
+    </section>
+    <section class="cv-section cv-line" id="skills" aria-labelledby="cv-skills">
+      <h2 id="cv-skills">Technical skills</h2>
+      <div class="cv-entries">
+        <div class="cv-entry"><h3>Programming</h3><p>Python, R, SQL, Java, C, MATLAB and Bash.</p></div>
+        <div class="cv-entry"><h3>Machine learning</h3><p>PyTorch, TensorFlow, scikit-learn, OpenCV, convolutional networks, image graphs, Grad-CAM, vision-language models and LLM-assisted research.</p></div>
+        <div class="cv-entry"><h3>Statistical modelling</h3><p>Structural equation models, counterfactual mediation, colocalisation, Mendelian randomisation and cross-cohort harmonisation.</p></div>
+        <div class="cv-entry"><h3>Scientific computing</h3><p>NumPy, pandas, SciPy, Matplotlib, SPSS, Linux, Git, GitHub, Jupyter, VS Code, LaTeX and trusted research environments.</p></div>
+      </div>
+    </section>
+    <section class="cv-section cv-line" id="service" aria-labelledby="cv-service">
+      <h2 id="cv-service">Academic service and presentations</h2>
+      <div class="cv-entries">
+        <div class="cv-entry"><h3>Peer review</h3><p>Programme committee member and reviewer for the IEEE International Conference on Bioinformatics and Biomedicine (BIBM).</p></div>
+        <div class="cv-entry"><h3>Southampton seminar</h3><p>Presented PhD research on oculomics and cardiovascular biomarkers.</p></div>
+        <div class="cv-entry"><h3>Earlier presentations</h3><p>Presented MSc research at KUST (March 2021), a poster on deep learning for industrial soft sensors (August 2021) and an Android literacy app for children (July 2018).</p></div>
+      </div>
+    </section>
+    <section class="cv-section cv-line" id="training" aria-labelledby="cv-training">
+      <h2 id="cv-training">Courses and certifications</h2>
+      <div class="cv-entries">
+        <div class="cv-entry"><h3>Coursera</h3><p>Machine Learning (Andrew Ng), Fundamentals of Machine Learning for Healthcare and Bioinformatics: Introduction and Methods.</p></div>
+        <div class="cv-entry"><h3>Cisco</h3><p>Programming Essentials in C and introductory courses in the Internet of Things, networking and cybersecurity.</p></div>
+      </div>
+    </section>
+    <section class="cv-section cv-line" id="industry" aria-labelledby="cv-industry">
+      <h2 id="cv-industry">Industry and volunteering</h2>
+      <div class="cv-entries">
+        <div class="cv-entry"><h3>Project manager</h3><p>Shan Construction Company, Islamabad (Dec 2017 – Feb 2022). Managed tenders, planning, cost estimates, billing and client communication. Tools included AutoCAD and Microsoft Office.</p></div>
+        <div class="cv-entry"><h3>Leadership and service</h3><p>Led civil engineering teams (2012–2022) and volunteered with Act of Kindness in Islamabad (2017–2024).</p></div>
+      </div>
+    </section>
+    <section class="cv-section cv-ref" id="references" aria-labelledby="cv-references">
+      <h2 id="cv-references">References</h2>
+      <div class="cv-entries">
+        <div class="cv-entry"><h3><a href="https://bashthebuilder.github.io/">Dr Shoaib Jameel</a></h3><p>Associate Professor, University of Southampton</p><a href="mailto:M.S.Jameel@soton.ac.uk">M.S.Jameel@soton.ac.uk</a></div>
+        <div class="cv-entry"><h3><a href="https://www.southampton.ac.uk/people/62tttx/doctor-ernesto-elias-vidal-rosas#about">Dr Ernesto Elias Vidal Rosas</a></h3><p>Lecturer, University of Southampton</p><a href="mailto:E.E.Vidal-Rosas@soton.ac.uk">E.E.Vidal-Rosas@soton.ac.uk</a></div>
+        <div class="cv-entry"><h3><a href="https://www.linkedin.com/in/drsaima-hassan/">Dr Saima Hassan</a></h3><p>Assistant Professor, Kohat University of Science and Technology</p><a href="mailto:saimahassan@kust.edu.pk">saimahassan@kust.edu.pk</a></div>
+      </div>
+    </section>
+  </div>
+</article>

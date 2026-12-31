@@ -170,3 +170,52 @@ body a:focus-visible, .homepage a:focus-visible, body .menu-toggle:focus-visible
 .earlier-news summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
 .earlier-news[open] summary { margin-bottom: 12px; }
 @media (max-width: 850px) { .homepage .news-timeline { grid-row: 1; } }
+
+/* Use the same edge and one divider per boundary across the portfolio. */
+@media screen {
+  .homepage .research-index, .homepage .press-feature,
+  .homepage .project-figure > a, .homepage .press-paper-figure > a,
+  .homepage .update-image, .profile-prose .pub-img-wrap {
+    border: 1px solid var(--line);
+    border-radius: 10px;
+  }
+  .homepage .project-grid, .homepage .update-item:first-child,
+  .profile-prose .pub-card, .profile-prose > h2 {
+    border-top: 1px solid var(--line);
+  }
+  .homepage .section, .profile-prose .pub-list {
+    border-bottom: 1px solid var(--line);
+  }
+  .homepage .section, .homepage .research-statement {
+    padding-block: clamp(36px, 4.5vw, 60px);
+  }
+  .homepage .update-item:first-child { padding-top: 27px; }
+  .homepage #research { padding-bottom: 0; }
+  .homepage .section-route {
+    margin-top: 0;
+    padding-block: 22px;
+    border-top: 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .profile-prose .pub-list { gap: 0; }
+  .profile-prose > h2 { padding-top: 25px; }
+  .profile-prose > h2:first-child { border-top: 0; margin-top: 0; padding-top: 0; }
+  .homepage .site-footer.wrap, .site-footer.wrap {
+    padding-block: 24px;
+    border-top: 1px solid var(--line);
+  }
+  .public-views-wrap .world-counter {
+    margin-top: 0;
+    border: 1px solid var(--line);
+    background: white;
+    box-shadow: none;
+    border-radius: 12px;
+    font-family: var(--text);
+    color: var(--ink);
+  }
+  .public-views-wrap .world-counter :is(.wc-country,.wc-choice,.wc-totals,button) { border-color: var(--line); }
+  .public-views-wrap .wc-totals { background: var(--wash); }
+  .public-views-wrap .world-counter :is(h2,.wc-totals strong) { color: var(--navy); }
+  .public-views-wrap .world-counter :is(.wc-eyebrow,a,button) { color: var(--accent); }
+  .public-views-wrap .world-counter :is(.wc-totals span,.wc-scope,.wc-details,.wc-status,.wc-unknown) { color: var(--muted); }
+}
