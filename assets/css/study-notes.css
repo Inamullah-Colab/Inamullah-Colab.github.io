@@ -1,0 +1,25 @@
+.study-notes{padding:clamp(32px,5vw,68px) 0;border-top:1px solid var(--line);scroll-margin-top:100px}
+.study-notes h2{font-size:clamp(2rem,4vw,3.65rem);line-height:1.09;letter-spacing:-.035em;margin:0 0 .65em}
+.study-notes h3{font-size:clamp(1.25rem,2vw,1.65rem);line-height:1.27;margin:0 0 .7em;letter-spacing:-.015em}
+.study-notes h3 a{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;text-decoration-color:var(--line)}
+.study-notes h3 a:hover,.study-notes summary:hover{color:var(--accent)}
+.study-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(22px,4vw,62px)}
+.study-notes p:not(.eyebrow){font-size:1.04rem;line-height:1.65;margin:0 0 1em;max-width:78ch}
+.study-notes .eyebrow{margin:0 0 1rem}
+.study-notes details{border-top:1px solid var(--line);padding:.85em 0}
+.study-notes summary{cursor:pointer;font-weight:600;line-height:1.4}
+.study-notes details[open] summary{margin-bottom:.65em}
+.study-notes .study-links{display:flex;flex-wrap:wrap;gap:1.5em;padding-top:1em;text-decoration:underline;text-underline-offset:4px}
+.study-notes figure{margin:0;min-width:0}
+.study-notes img{display:block;width:100%;height:auto;border:1px solid var(--line)}
+.study-notes figcaption{font-size:.9rem;line-height:1.5;color:var(--muted);margin:.7em 0 1em}
+.study-notes .mr-chart{margin-top:2rem;padding:clamp(16px,3vw,38px);border:1px solid var(--line)}
+.estimate{display:grid;grid-template-columns:13em 1fr 10em;align-items:center;gap:1.25em;font-size:1rem;font-variant-numeric:tabular-nums}
+.interval{position:relative;height:3rem;background:linear-gradient(var(--line),var(--line)) center/100% 1px no-repeat}
+.interval:before{content:"";position:absolute;left:16.66667%;height:100%;border-left:1px dashed var(--muted)}
+.interval i,.interval b{display:block;position:absolute;top:50%;background:#087c77}
+.interval i{height:3px;transform:translateY(-50%)}
+.interval b{width:12px;height:12px;transform:translate(-50%,-50%);border-radius:50%}
+.study-notes .mr-chart p:last-child{margin:1.25rem 0 0}
+@media(max-width:800px){.study-pair{grid-template-columns:1fr}.estimate{grid-template-columns:1fr auto;gap:0 .6rem;font-size:.87rem}.interval{grid-column:1/-1;grid-row:2;height:2rem}.study-notes .mr-chart{margin-top:1rem}}
+@media(max-width:420px){.estimate{display:flex;align-items:stretch;flex-direction:column}.interval{order:3}}

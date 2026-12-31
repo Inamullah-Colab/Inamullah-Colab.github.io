@@ -1,6 +1,6 @@
 ---
 layout: portfolio-page
-description: "Published studies, conference papers and manuscripts, with links to the original work."
+description: "Preprints, journal articles and conference papers."
 wide: true
 title: "Publications"
 permalink: /publications/
@@ -12,6 +12,9 @@ author_profile: false
 {% assign publications = site.data.publications | sort: "date" | reverse %}
 
 <p>For an overview of the questions behind these studies, <a href="/#research">explore the research programme</a>.</p>
+
+{% include preprints.html %}
+<p><a href="/#retinal-mr">Under review · Retinal traits, circulating lipids and age-related macular degeneration in a cross-cohort Mendelian randomization study</a> · <a href="https://github.com/Inamullah-Colab/retinal-organ-mr">Code</a></p>
 
 {% assign publication_types = "manuscripts|conferences" | split: "|" %}
 
