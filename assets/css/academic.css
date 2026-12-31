@@ -159,3 +159,11 @@ body a:focus-visible, .homepage a:focus-visible, body .menu-toggle:focus-visible
   body, body.homepage, body.knowledge-page { background: white; color: black; }
   .site-header, .site-footer, .public-views-wrap { display: none; }
 }
+
+/* Keep the dated updates together, ahead of the press feature on small screens. */
+.news-timeline { min-width: 0; }
+.earlier-news { border-top: 1px solid var(--line); }
+.earlier-news summary { cursor: pointer; color: var(--accent); font-weight: 600; font-size: 16px; padding: 16px 0; }
+.earlier-news summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.earlier-news[open] summary { margin-bottom: 12px; }
+@media (max-width: 850px) { .homepage .news-timeline { grid-row: 1; } }

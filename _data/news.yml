@@ -1,5 +1,38 @@
-# Add new announcements here, using the actual announcement/publication date.
-# The homepage displays the four most recent entries automatically.
+# Use the announcement or publication date. The five newest items appear first.
+# 31 December is the website announcement date for the SSRN preprint.
+- date: '2026-12-31'
+  category: Preprint · SSRN
+  image: /images/retisem-pathways-workflow.webp
+  image_alt: RetiSEM workflow from biological constraints and graph estimation to mediation analysis
+  title: RetiSEM explores whether retinal changes mediate vascular disease
+  summary: We tested RetiSEM in ten simulated scenarios. The preprint explains why a study of retinal mediation needs verified links between individual records, using NHANES and retinal imaging data as an example.
+  url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7889998
+  link_label: Read the RetiSEM preprint
+- date: '2026-12-12'
+  category: Research code
+  image: /images/retinal-mr-overview.webp
+  image_alt: Cohort map for Mendelian randomisation analyses of retinal imaging, blood lipids and disease outcomes
+  title: Code for cross-cohort Mendelian randomisation is now on GitHub
+  summary: The code shows how to harmonise genetic summary statistics across studies. We compared UK Biobank and LIFE-Adult estimates for retinal layer thickness using 17 shared variants and the same FinnGen outcome, dry age-related macular degeneration.
+  url: https://github.com/Inamullah-Colab/retinal-organ-mr
+  link_label: Explore the code and workflow
+- date: '2026-11-19'
+  category: Preprint · Research Square
+  image: /images/lesion-vascular-workflow.jpg
+  image_alt: Workflow combining predicted retinal lesions with vessel maps to grade diabetic retinopathy
+  title: Does the location of a retinal lesion help grade diabetic retinopathy?
+  summary: We used models trained on DDR annotations to locate lesions in 2,874 APTOS photographs. On 575 test images, adding vessel context improved agreement with reference grades over a model using lesions alone.
+  url: https://www.researchsquare.com/article/rs-11777044/v1
+  link_label: Read the preprint
+- date: '2026-11-03'
+  category: Research software
+  image: /images/retinalinsight-current-results.webp
+  image_alt: RetinalInsight dashboard showing a retinal photograph, model attention and grading probabilities
+  title: 'RetinalInsight: bringing retinal AI evidence into view'
+  summary: Explore a retinal photograph alongside model attention, vessel maps and vascular measurements. Discover the story behind the research workspace and how to inspect its results.
+  url: /news/2026/11/retinalinsight-contextual-dr-grading/
+  link_label: 'Read the story & explore the software'
+  story: true
 - date: '2026-10-27'
   category: Paper published
   image: /images/scirep-2025.png
