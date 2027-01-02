@@ -1,7 +1,7 @@
 ---
 layout: hub-article
 title: "Gates Cambridge Scholarship 2027/28: fully funded postgraduate study"
-description: "Around 55 international-round awards. Remaining eligible courses have a funding deadline of 6 January 2027, 11:59 pm GMT."
+description: "Around 55 international-round awards. Gates funding deadline for January-deadline courses: 6 January 2027, 11:59 pm GMT."
 date: 2027-01-02 12:00:00 +0000
 permalink: /scholarships/gates-cambridge-scholarship-2027/
 hub_category: Scholarships
@@ -23,7 +23,7 @@ The Gates Cambridge Scholarship supports outstanding candidates from outside the
 
 The January deadline is **4:59 am Pakistan time on Thursday 7 January 2027**. Only courses whose own funding deadline is 6 January remain eligible for this round; the later general admissions deadline for a course does not extend Gates Cambridge funding. The complete application, including references, must arrive by the applicable deadline. Check the [University funding dates](https://www.postgraduate.study.cam.ac.uk/funding) and your chosen course's application page before starting.
 
-Examples of Cambridge courses listing the January funding cutoff include [PhD in Pure Mathematics and Mathematical Statistics](https://www.postgraduate.study.cam.ac.uk/courses/directory/mapmpdpms/apply), [PhD in Applied Mathematics and Theoretical Physics](https://www.postgraduate.study.cam.ac.uk/courses/directory/maampdmtp/apply) and [PhD in Infection and Immunity](https://www.postgraduate.study.cam.ac.uk/courses/directory/cvmdpdiim/apply). Individual course entry and earlier selection requirements still apply. Browse the [postgraduate course directory](https://www.postgraduate.study.cam.ac.uk/courses) for other subjects and exact deadlines.
+Examples of Cambridge courses listing the January funding cutoff include [PhD in Pure Mathematics and Mathematical Statistics](https://www.postgraduate.study.cam.ac.uk/courses/directory/mapmpdpms/apply), [PhD in Applied Mathematics and Theoretical Physics](https://www.postgraduate.study.cam.ac.uk/courses/directory/maampdmtp/apply) and [PhD in Infection and Immunity](https://www.postgraduate.study.cam.ac.uk/courses/directory/cvmdpdiim/apply). For a Master's example, the [MPhil in Computational Biology](https://www.postgraduate.study.cam.ac.uk/courses/directory/maammpcbi/apply) lists 6 January 2027 for funding and 2 February 2027 for general admission. Applicants must document their mathematical and computational skills. Individual course entry and earlier selection requirements still apply. Browse the [postgraduate course directory](https://www.postgraduate.study.cam.ac.uk/courses) for other subjects and exact deadlines.
 
 ## Funding and number of awards
 
@@ -43,6 +43,8 @@ The award covers the applicable university tuition fee, living support, travel t
 2. Complete the course and funding sections in the [Cambridge Applicant Portal](https://www.postgraduate.study.cam.ac.uk/apply). Select Gates Cambridge funding and answer its additional questions.
 3. Prepare your CV, transcripts, required course documents and English evidence where applicable. Arrange the admission references and the additional Gates Cambridge reference. Doctoral applicants should prepare the research proposal requested by their course and check any supervisor requirements.
 4. Submit everything by the course funding deadline; confirm that referees have uploaded their references by then.
+
+**Reference tip:** [Cambridge's Admissions Office confirms](https://camadmissions.zendesk.com/hc/en-gb/articles/8369262916626-Can-I-nominate-the-same-person-as-my-academic-professional-referee-and-my-Gates-Cambridge-referee) that one person may serve as both an admission referee and your Gates referee. They must respond to each separate request with an appropriately focused reference before the relevant deadline.
 
 **Official links:** [Gates Cambridge 2027/28 funding listing](https://www.student-funding.cam.ac.uk/fund/gates-cambridge-scholarship-2026) · [Cambridge funding and deadlines](https://www.postgraduate.study.cam.ac.uk/funding) · [Gates Cambridge Trust](https://www.gatescambridge.org/).
 
